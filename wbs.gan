@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="ほんの貸し借りシステム" company="" webLink="http://" view-date="2017-05-01" view-index="0" gantt-divider-location="621" resource-divider-location="371" version="2.8.4" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="ほんの貸し借りシステム" company="" webLink="http://" view-date="2017-05-01" view-index="0" gantt-divider-location="924" resource-divider-location="371" version="2.8.4" locale="ja_JP">
     <description/>
     <view zooming-state="default:8" id="gantt-chart">
-        <field id="tpd3" name="名前" width="317" order="0"/>
-        <field id="tpd4" name="開始日" width="106" order="1"/>
-        <field id="tpd5" name="終了日" width="183" order="2"/>
+        <field id="tpd3" name="名前" width="526" order="0"/>
+        <field id="tpd4" name="開始日" width="108" order="1"/>
+        <field id="tpd5" name="終了日" width="286" order="2"/>
         <option id="color.recent"><![CDATA[#ff0000]]></option>
     </view>
     <view id="resource-table">
-        <field id="0" name="名前" width="247" order="0"/>
-        <field id="1" name="役割" width="122" order="1"/>
+        <field id="0" name="名前" width="246" order="0"/>
+        <field id="1" name="役割" width="121" order="1"/>
     </view>
     <!-- -->
     <calendars base-id="なし">
@@ -71,6 +71,7 @@
                 <task id="17" name="画面デザイン" meeting="false" start="2017-06-02" duration="1" complete="0" expand="true"/>
                 <task id="74" name="貸出状況の管理" meeting="false" start="2017-06-02" duration="1" complete="0" expand="true"/>
                 <task id="62" name="返却画面" meeting="false" start="2017-06-02" duration="1" complete="0" expand="true"/>
+                <task id="79" name="ログイン画面" meeting="false" start="2017-06-02" duration="1" complete="0" expand="true"/>
                 <task id="60" name="貸出画面" meeting="false" start="2017-06-02" duration="1" complete="0" expand="true"/>
                 <task id="56" name="所持本の管理" meeting="false" start="2017-06-02" duration="1" complete="0" expand="true">
                     <task id="66" name="所持本の登録" meeting="false" start="2017-06-02" duration="1" complete="0" expand="true"/>
