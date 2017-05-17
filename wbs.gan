@@ -1,14 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="ほんの貸し借りシステム" company="" webLink="http://" view-date="2017-05-28" view-index="0" gantt-divider-location="1273" resource-divider-location="371" version="2.8.4" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="ほんの貸し借りシステム" company="" webLink="http://" view-date="2017-04-30" view-index="1" gantt-divider-location="489" resource-divider-location="371" version="2.8.4" locale="ja_JP">
     <description/>
     <view zooming-state="default:6" id="gantt-chart">
-        <field id="tpd3" name="名前" width="674" order="0"/>
-        <field id="tpd4" name="開始日" width="215" order="1"/>
-        <field id="tpd5" name="終了日" width="380" order="2"/>
+        <field id="tpd3" name="名前" width="246" order="0"/>
+        <field id="tpd4" name="開始日" width="85" order="1"/>
+        <field id="tpd5" name="終了日" width="143" order="2"/>
         <option id="color.recent"><![CDATA[#ff0000]]></option>
     </view>
     <view id="resource-table">
-        <field id="0" name="名前" width="246" order="0"/>
-        <field id="1" name="役割" width="121" order="1"/>
+        <field id="0" name="名前" width="247" order="0"/>
+        <field id="1" name="役割" width="122" order="1"/>
     </view>
     <!-- -->
     <calendars base-id="なし">
@@ -87,7 +87,15 @@
             <task id="23" name="前期発表" color="#8cb6ce" meeting="false" start="2017-09-29" duration="1" complete="0" expand="true"/>
         </task>
     </tasks>
-    <resources/>
+    <resources>
+        <resource id="0" name="喜多" function="Default:1" contacts="kbc14a04@stu.kawahara.ac.jp" phone=""/>
+        <resource id="1" name="中村" function="Default:0" contacts="kbc14a08@stu.kawahara.ac.jp" phone=""/>
+        <resource id="2" name="宮田" function="Default:0" contacts="kbc14a13@stu.kawahara.ac.jp" phone=""/>
+        <resource id="3" name="河野" function="Default:0" contacts="kbc15a08@stu.kawahara.ac.jp" phone=""/>
+        <resource id="4" name="上地" function="Default:0" contacts="kbc16a04@stu.kawahara.ac.jp" phone=""/>
+        <resource id="5" name="久保" function="Default:0" contacts="kbc16a07@stu.kawahara.ac.jp" phone=""/>
+        <resource id="6" name="白方" function="Default:0" contacts="kbc16a10@stu.kawahara.ac.jp" phone=""/>
+    </resources>
     <allocations/>
     <vacations/>
     <previous/>
