@@ -1,1 +1,1 @@
-Welcome to the BookChain wiki!
+BookChain（仮称）の開発に関係する各種ドキュメントを保存するためのWikiです。
