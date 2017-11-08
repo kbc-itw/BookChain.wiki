@@ -5,6 +5,8 @@
 | userId      | Int    | id     |
 | displeyName | String | 表示名 |
 
+---
+
 ## List Users
 
 条件に一致するユーザーのリストを返却する。
@@ -25,13 +27,19 @@
 
 `$ curl http://domain/users`
 
+---
+
 ## Create a User
 
 not support
 
+---
+
 ## Update a User
 
 not support
+
+---
 
 ## Retrieve a User
 
@@ -48,6 +56,8 @@ URL内で指定されたIDのユーザーを返却する。
 ### Example Request
 
 `$ curl http://domain/users/{userId}`
+
+---
 
 ## Delete a User
 
