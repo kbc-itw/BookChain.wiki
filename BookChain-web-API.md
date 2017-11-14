@@ -1,7 +1,9 @@
 ## REST API エンドポイント一覧
 
-| Resource                                                                    | Base Route  |
-| --------------------------------------------------------------------------- | ----------- |
-| [Users](https://github.com/kbc-itw/BookChain/wiki/BookChain-web-API-Users)  | /users/     |
-| Ownership                                                                   | /ownership/ |
-| Lendings                                                                    | /lendings/  |
+| Resource                                                                    | Base Route              |
+| --------------------------------------------------------------------------- | ----------------------- |
+| [Users](https://github.com/kbc-itw/BookChain/wiki/BookChain-web-API-Users)  | /users/                 |
+| [User-Lendings]()                                                           | /users/{id}/lendings/   |
+| [User-Borrowings]()                                                         | /users/{id}/borrowings/ |
+| [Ownership]()                                                               | /ownership/             |
+| [Tradings]()                                                                | /tradings/              |
