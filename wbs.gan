@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="ほんの貸し借りシステム" company="" webLink="http://" view-date="2018-02-12" view-index="0" gantt-divider-location="834" resource-divider-location="1226" version="2.8.5" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="ほんの貸し借りシステム" company="" webLink="http://" view-date="2017-11-01" view-index="0" gantt-divider-location="594" resource-divider-location="1226" version="2.8.4" locale="ja_JP">
     <description/>
-    <view zooming-state="default:0" id="gantt-chart">
-        <field id="tpd3" name="名前" width="347" order="0"/>
-        <field id="tpd4" name="開始日" width="212" order="1"/>
-        <field id="tpd5" name="終了日" width="256" order="2"/>
+    <view zooming-state="default:8" id="gantt-chart">
+        <field id="tpd3" name="名前" width="268" order="0"/>
+        <field id="tpd4" name="開始日" width="126" order="1"/>
+        <field id="tpd5" name="終了日" width="181" order="2"/>
         <option id="color.recent"><![CDATA[#ff0066 #ff0066 #330033 #ff3333 #ff0000 #ff9999 #ff6666 #ff6600]]></option>
     </view>
     <view id="resource-table">
@@ -34,7 +34,7 @@
             <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
         </taskproperties>
-        <task id="0" name="ほんの貸し借りシステム開発" color="#8cb6ce" meeting="false" start="2017-05-10" duration="218" complete="38" expand="true">
+        <task id="0" name="BookChain" color="#8cb6ce" meeting="false" start="2017-05-10" duration="214" complete="55" expand="true">
             <task id="3" name="要件管理" meeting="false" start="2017-05-10" duration="11" complete="100" expand="true">
                 <depend id="6" type="2" difference="0" hardness="Strong"/>
                 <depend id="8" type="2" difference="0" hardness="Strong"/>
@@ -50,12 +50,13 @@
                 <depend id="12" type="2" difference="0" hardness="Strong"/>
                 <task id="7" name="技術策定" color="#8cb6ce" meeting="false" start="2017-05-25" duration="8" complete="100" expand="true"/>
             </task>
-            <task id="8" name="仕様書作成" color="#000000" meeting="false" start="2017-06-06" duration="124" complete="51" expand="true">
+            <task id="8" name="仕様書作成" color="#000000" meeting="false" start="2017-06-06" duration="120" complete="78" expand="true">
                 <depend id="11" type="2" difference="0" hardness="Strong"/>
                 <depend id="13" type="2" difference="0" hardness="Strong"/>
                 <task id="9" name="外部仕様書作成" color="#8cb6ce" meeting="false" start="2017-06-06" duration="10" complete="97" expand="true">
                     <depend id="37" type="2" difference="0" hardness="Strong"/>
                     <depend id="592" type="2" difference="100" hardness="Strong"/>
+                    <depend id="618" type="2" difference="0" hardness="Rubber"/>
                     <task id="649" name="ユースケース記述作成" color="#8cb6ce" meeting="false" start="2017-06-06" duration="10" complete="100" expand="true" cost-manual-value="0.0" cost-calculated="true"/>
                     <task id="647" name="ユースケース図作成" color="#8cb6ce" meeting="false" start="2017-06-06" duration="1" complete="100" expand="true" cost-manual-value="0.0" cost-calculated="true">
                         <depend id="649" type="3" difference="0" hardness="Strong"/>
@@ -68,18 +69,16 @@
                         <task id="714" name="デザイン" color="#8cb6ce" meeting="false" start="2017-06-08" duration="2" complete="100" expand="true"/>
                     </task>
                 </task>
-                <task id="37" name="内部仕様書作成" color="#8cb6ce" meeting="false" start="2017-11-07" duration="11" complete="10" expand="true">
+                <task id="37" name="内部仕様書作成" color="#8cb6ce" meeting="false" start="2017-11-07" duration="7" complete="64" expand="true">
                     <depend id="10" type="2" difference="0" hardness="Strong"/>
-                    <task id="592" name="データモデル設計" color="#8cb6ce" meeting="false" start="2017-11-07" duration="4" complete="30" expand="true" cost-manual-value="0.0" cost-calculated="true">
-                        <depend id="618" type="2" difference="0" hardness="Strong"/>
-                    </task>
-                    <task id="618" name="WebAPI設計" color="#8cb6ce" meeting="false" start="2017-11-13" duration="7" complete="0" expand="true">
+                    <task id="592" name="データモデル設計" color="#8cb6ce" meeting="false" start="2017-11-07" duration="4" complete="90" expand="true" cost-manual-value="0.0" cost-calculated="true"/>
+                    <task id="618" name="WebAPI設計" color="#8cb6ce" meeting="false" start="2017-11-07" duration="7" complete="50" expand="true">
                         <depend id="10" type="2" difference="0" hardness="Strong"/>
                     </task>
                 </task>
-                <task id="10" name="ソフトウェア見積もり" color="#8cb6ce" meeting="false" start="2017-11-22" duration="3" complete="50" expand="true"/>
+                <task id="10" name="ソフトウェア見積もり" color="#8cb6ce" meeting="false" start="2017-11-16" duration="3" complete="50" expand="true"/>
             </task>
-            <task id="11" name="開発計画" color="#000000" meeting="false" start="2017-11-27" duration="2" complete="50" expand="true">
+            <task id="11" name="開発計画" color="#000000" meeting="false" start="2017-11-21" duration="2" complete="50" expand="true">
                 <depend id="14" type="2" difference="0" hardness="Strong"/>
                 <depend id="52" type="2" difference="0" hardness="Strong"/>
                 <depend id="166" type="2" difference="0" hardness="Strong"/>
@@ -89,93 +88,93 @@
                 <depend id="187" type="2" difference="0" hardness="Strong"/>
                 <depend id="196" type="2" difference="0" hardness="Strong"/>
                 <depend id="785" type="2" difference="0" hardness="Strong"/>
-                <task id="12" name="開発環境検討" color="#8cb6ce" meeting="false" start="2017-11-27" duration="1" complete="100" expand="true">
+                <task id="12" name="開発環境検討" color="#8cb6ce" meeting="false" start="2017-11-21" duration="1" complete="100" expand="true">
                     <depend id="13" type="2" difference="0" hardness="Strong"/>
                 </task>
-                <task id="13" name="仕様決定・作業見積もり・計画書作成" color="#8cb6ce" meeting="false" start="2017-11-28" duration="1" complete="0" expand="true"/>
+                <task id="13" name="仕様決定・作業見積もり・計画書作成" color="#8cb6ce" meeting="false" start="2017-11-22" duration="1" complete="0" expand="true"/>
             </task>
-            <task id="14" name="システム開発" color="#000000" meeting="false" start="2017-11-29" duration="58" complete="3" expand="true">
+            <task id="14" name="システム開発" color="#000000" meeting="false" start="2017-11-23" duration="58" complete="11" expand="true">
                 <depend id="18" type="2" difference="0" hardness="Strong"/>
                 <depend id="299" type="2" difference="0" hardness="Strong"/>
-                <task id="262" name="コーディング" color="#000000" meeting="false" start="2017-11-29" duration="58" complete="3" expand="true">
-                    <task id="192" name="クライアント画面実装" color="#000000" meeting="false" start="2017-11-29" duration="17" complete="0" expand="true">
-                        <task id="196" name="アプリTOP" color="#8cb6ce" meeting="false" start="2017-11-29" duration="7" complete="0" expand="true">
+                <task id="262" name="コーディング" color="#000000" meeting="false" start="2017-11-23" duration="58" complete="11" expand="true">
+                    <task id="192" name="クライアント画面実装" color="#000000" meeting="false" start="2017-11-23" duration="17" complete="40" expand="true">
+                        <task id="196" name="アプリTOP" color="#8cb6ce" meeting="false" start="2017-11-23" duration="7" complete="100" expand="true">
                             <depend id="193" type="2" difference="0" hardness="Strong"/>
                             <depend id="194" type="2" difference="0" hardness="Strong"/>
                             <depend id="195" type="2" difference="0" hardness="Strong"/>
                         </task>
-                        <task id="193" name="ログイン画面" color="#8cb6ce" meeting="false" start="2017-12-08" duration="3" complete="0" expand="true">
+                        <task id="193" name="ログイン画面" color="#8cb6ce" meeting="false" start="2017-12-04" duration="3" complete="0" expand="true">
                             <depend id="194" type="2" difference="0" hardness="Strong"/>
                         </task>
-                        <task id="194" name="貸出画面" color="#8cb6ce" meeting="false" start="2017-12-13" duration="7" complete="0" expand="true"/>
-                        <task id="195" name="返却画面" color="#8cb6ce" meeting="false" start="2017-12-12" duration="7" complete="0" expand="true"/>
+                        <task id="194" name="貸出画面" color="#8cb6ce" meeting="false" start="2017-12-07" duration="7" complete="20" expand="true"/>
+                        <task id="195" name="返却画面" color="#8cb6ce" meeting="false" start="2017-12-06" duration="7" complete="20" expand="true"/>
                     </task>
-                    <task id="59" name="バーコード読み込み" color="#8cb6ce" meeting="false" start="2017-11-29" duration="3" complete="0" expand="true">
+                    <task id="59" name="バーコード読み込み" color="#8cb6ce" meeting="false" start="2017-11-23" duration="3" complete="0" expand="true">
                         <depend id="194" type="2" difference="0" hardness="Strong"/>
                         <depend id="195" type="2" difference="0" hardness="Strong"/>
-                        <task id="166" name="QRコード読み込み" color="#8cb6ce" meeting="false" start="2017-11-29" duration="1" complete="0" expand="true"/>
-                        <task id="168" name="１次元バーコード読み込み" color="#8cb6ce" meeting="false" start="2017-11-29" duration="3" complete="0" expand="true"/>
+                        <task id="166" name="QRコード読み込み" color="#8cb6ce" meeting="false" start="2017-11-23" duration="1" complete="0" expand="true"/>
+                        <task id="168" name="１次元バーコード読み込み" color="#8cb6ce" meeting="false" start="2017-11-23" duration="3" complete="0" expand="true"/>
                     </task>
-                    <task id="52" name="個人識別QRコード生成" color="#8cb6ce" meeting="false" start="2017-11-29" duration="9" complete="30" expand="true">
+                    <task id="52" name="部屋QRコード生成" color="#8cb6ce" meeting="false" start="2017-11-23" duration="9" complete="30" expand="true">
                         <depend id="194" type="2" difference="0" hardness="Strong"/>
                         <depend id="195" type="2" difference="0" hardness="Strong"/>
                     </task>
-                    <task id="174" name="GoogleBooksAPIからの情報取得" color="#8cb6ce" meeting="false" start="2017-11-29" duration="1" complete="0" expand="true"/>
-                    <task id="172" name="（サーバサイド）RESTful APIの実装" meeting="false" start="2017-11-29" duration="58" complete="0" expand="true">
-                        <task id="187" name="ユーザ認証（ログイン）" color="#8cb6ce" meeting="false" start="2017-11-29" duration="7" complete="0" expand="true"/>
-                        <task id="175" name="会員情報の管理" meeting="false" start="2017-11-29" duration="13" complete="0" expand="false">
+                    <task id="174" name="GoogleBooksAPIからの情報取得" color="#8cb6ce" meeting="false" start="2017-11-23" duration="1" complete="100" expand="true"/>
+                    <task id="172" name="（サーバサイド）RESTful APIの実装" meeting="false" start="2017-11-23" duration="58" complete="0" expand="true">
+                        <task id="187" name="ユーザ認証（ログイン）" color="#8cb6ce" meeting="false" start="2017-11-23" duration="7" complete="0" expand="true"/>
+                        <task id="175" name="会員情報の管理" meeting="false" start="2017-11-23" duration="13" complete="0" expand="false">
                             <depend id="182" type="2" difference="0" hardness="Strong"/>
                             <depend id="780" type="2" difference="0" hardness="Rubber"/>
-                            <task id="176" name="会員情報の追加（登録）" color="#8cb6ce" meeting="false" start="2017-11-29" duration="5" complete="0" expand="true">
+                            <task id="176" name="会員情報の追加（登録）" color="#8cb6ce" meeting="false" start="2017-11-23" duration="5" complete="0" expand="true">
                                 <depend id="177" type="2" difference="0" hardness="Strong"/>
                                 <depend id="179" type="2" difference="0" hardness="Strong"/>
                             </task>
-                            <task id="177" name="会員情報の取得" color="#8cb6ce" meeting="false" start="2017-12-06" duration="3" complete="0" expand="true">
+                            <task id="177" name="会員情報の取得" color="#8cb6ce" meeting="false" start="2017-11-30" duration="3" complete="0" expand="true">
                                 <depend id="178" type="2" difference="0" hardness="Strong"/>
                             </task>
-                            <task id="178" name="会員情報の更新" color="#8cb6ce" meeting="false" start="2017-12-11" duration="5" complete="0" expand="true"/>
-                            <task id="179" name="会員情報の削除" color="#8cb6ce" meeting="false" start="2017-12-06" duration="5" complete="0" expand="true"/>
+                            <task id="178" name="会員情報の更新" color="#8cb6ce" meeting="false" start="2017-12-05" duration="5" complete="0" expand="true"/>
+                            <task id="179" name="会員情報の削除" color="#8cb6ce" meeting="false" start="2017-11-30" duration="5" complete="0" expand="true"/>
                         </task>
-                        <task id="181" name="所持本の管理" meeting="false" start="2017-12-18" duration="15" complete="0" expand="false">
+                        <task id="181" name="所持本の管理" meeting="false" start="2017-12-12" duration="15" complete="0" expand="true">
                             <depend id="780" type="2" difference="0" hardness="Rubber"/>
-                            <task id="182" name="所持本の登録" color="#8cb6ce" meeting="false" start="2017-12-18" duration="5" complete="0" expand="true">
+                            <task id="182" name="所持本の登録" color="#8cb6ce" meeting="false" start="2017-12-12" duration="5" complete="0" expand="true">
                                 <depend id="183" type="2" difference="0" hardness="Strong"/>
                                 <depend id="184" type="2" difference="0" hardness="Strong"/>
                             </task>
-                            <task id="183" name="所持本の取得" color="#8cb6ce" meeting="false" start="2017-12-25" duration="5" complete="0" expand="true">
+                            <task id="183" name="所持本の取得" color="#8cb6ce" meeting="false" start="2017-12-19" duration="5" complete="0" expand="true">
                                 <depend id="185" type="2" difference="0" hardness="Strong"/>
                             </task>
-                            <task id="184" name="所持本の削除" color="#8cb6ce" meeting="false" start="2017-12-25" duration="5" complete="0" expand="true"/>
-                            <task id="185" name="所持本の更新" color="#8cb6ce" meeting="false" start="2018-01-01" duration="5" complete="0" expand="true"/>
+                            <task id="184" name="所持本の削除" color="#8cb6ce" meeting="false" start="2017-12-19" duration="5" complete="0" expand="true"/>
+                            <task id="185" name="所持本の更新" color="#8cb6ce" meeting="false" start="2017-12-26" duration="5" complete="0" expand="true"/>
                         </task>
-                        <task id="780" name="貸出状況の管理" color="#000000" meeting="false" start="2018-01-08" duration="30" complete="0" expand="true">
-                            <task id="785" name="貸出情報登録" color="#8cb6ce" meeting="false" start="2018-01-08" duration="10" complete="0" expand="true">
+                        <task id="780" name="貸出状況の管理" color="#000000" meeting="false" start="2018-01-02" duration="30" complete="0" expand="true">
+                            <task id="785" name="貸出情報登録" color="#8cb6ce" meeting="false" start="2018-01-02" duration="10" complete="0" expand="true">
                                 <depend id="790" type="2" difference="0" hardness="Strong"/>
                                 <depend id="795" type="2" difference="0" hardness="Strong"/>
                             </task>
-                            <task id="790" name="返却情報登録" color="#8cb6ce" meeting="false" start="2018-01-22" duration="10" complete="0" expand="true"/>
-                            <task id="795" name="貸出情報の削除" color="#8cb6ce" meeting="false" start="2018-01-22" duration="10" complete="0" expand="true">
+                            <task id="790" name="返却情報登録" color="#8cb6ce" meeting="false" start="2018-01-16" duration="10" complete="0" expand="true"/>
+                            <task id="795" name="貸出情報の削除" color="#8cb6ce" meeting="false" start="2018-01-16" duration="10" complete="0" expand="true">
                                 <depend id="796" type="2" difference="0" hardness="Strong"/>
                             </task>
-                            <task id="796" name="貸出状況の閲覧" color="#8cb6ce" meeting="false" start="2018-02-05" duration="10" complete="0" expand="true"/>
+                            <task id="796" name="貸出状況の閲覧" color="#8cb6ce" meeting="false" start="2018-01-30" duration="10" complete="0" expand="true"/>
                         </task>
                     </task>
                 </task>
             </task>
-            <task id="18" name="テスト・評価" color="#000000" meeting="false" start="2018-02-19" duration="5" complete="0" expand="true">
+            <task id="18" name="テスト・評価" color="#000000" meeting="false" start="2018-02-13" duration="5" complete="0" expand="true">
                 <depend id="20" type="2" difference="0" hardness="Strong"/>
-                <task id="299" name="結合テスト" color="#8cb6ce" meeting="false" start="2018-02-19" duration="5" complete="0" expand="true">
+                <task id="299" name="結合テスト" color="#8cb6ce" meeting="false" start="2018-02-13" duration="5" complete="0" expand="true">
                     <depend id="19" type="2" difference="0" hardness="Strong"/>
                     <depend id="22" type="2" difference="0" hardness="Strong"/>
                 </task>
-                <task id="19" name="完成予定" color="#8cb6ce" meeting="true" start="2018-02-26" duration="0" complete="0" expand="true">
+                <task id="19" name="完成予定" color="#8cb6ce" meeting="true" start="2018-02-20" duration="0" complete="0" expand="true">
                     <depend id="21" type="2" difference="0" hardness="Strong"/>
                     <depend id="22" type="2" difference="0" hardness="Strong"/>
                 </task>
             </task>
-            <task id="20" name="ドキュメント作成" color="#000000" meeting="false" start="2018-02-26" duration="10" complete="0" expand="true">
-                <task id="21" name="プレゼン資料" color="#8cb6ce" meeting="false" start="2018-02-26" duration="10" complete="0" expand="true"/>
-                <task id="22" name="ソフトウェアマニュアル" color="#8cb6ce" meeting="false" start="2018-02-26" duration="10" complete="0" expand="true"/>
+            <task id="20" name="ドキュメント作成" color="#000000" meeting="false" start="2018-02-20" duration="10" complete="0" expand="true">
+                <task id="21" name="プレゼン資料" color="#8cb6ce" meeting="false" start="2018-02-20" duration="10" complete="0" expand="true"/>
+                <task id="22" name="ソフトウェアマニュアル" color="#8cb6ce" meeting="false" start="2018-02-20" duration="10" complete="0" expand="true"/>
             </task>
             <task id="23" name="前期発表" color="#8cb6ce" meeting="true" start="2017-10-05" duration="0" complete="0" expand="true"/>
             <task id="325" name="卒研発表（予想）" color="#8cb6ce" meeting="true" start="2018-02-12" duration="0" complete="0" expand="true"/>
