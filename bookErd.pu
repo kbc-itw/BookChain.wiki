@@ -1,0 +1,43 @@
+@startuml
+
+package "クライアント" as client {
+    entity "ユーザ" as user {
+        <u> userId [String] </u>
+        userName [String]
+        mailAddress [String]
+    }
+
+    entity "所持本" as book {
+        <u>userId [String] </u>
+        <u> ISBNCode [String] </u>
+        entryDateTime [String]
+        deletedAt [String]
+    }
+}
+
+package "システム" as system {
+    entity "貸し借りシステム" as trade {
+        <u> tradeId [String] </u>
+        lendUserId [String]
+        borrowUserId [String]
+        ISBNCode [Number]
+        lendDateTime [String]
+        returnDateTime [String]
+    }
+
+    entity "認証システム" as auth {
+        <u> userId [String] </u>
+    }
+}
+
+user "1" -----> "0..*" book
+user "2" -----> "0..*" trade
+user "1" -----> "1..*" auth
+book "1" -----> "0..*" trade
+
+note top of user : 主キー：userId\n非null：userId, userName, mailAddress\n外部キー：userId(認証システム.userId)
+note left of book : 主キー：userId, ISBNCode\n非null：userId, ISBNCode, entryDateTime\n外部キー：userId(認証システム.userId)\nentryDateTime, deletedAtはISO8601形式で格納\ndeletedAtは初期値null
+note top of trade : 主キー：tradeId\n非null：tradeId, lendUserId, borrowUserId, ISBNCode, lendDateTime\n外部キー：lendUserId, borrowUserId\nlendDateTime, returnDateTimeはISO8601形式で格納\nreturnDateTimeは初期値null
+note right of auth : 主キー：userId\n非null：userId\nサロゲートKey：userId
+
+@enduml
