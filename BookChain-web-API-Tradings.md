@@ -67,7 +67,9 @@ URL内で指定されたIDの取引情報を返却する。
 
 ### Arguments
 
-no arguments required
+| name | type | default | description |
+| ---- | ---- | ------- | ----------- |
+| id   | Int  | -       |             |
 
 ### Definition
 
