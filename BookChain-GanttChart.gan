@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2017-12-31" view-index="0" gantt-divider-location="443" resource-divider-location="300" version="2.8.4" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2017-12-01" view-index="1" gantt-divider-location="443" resource-divider-location="300" version="2.8.4" locale="ja_JP">
     <description/>
-    <view zooming-state="default:4" id="gantt-chart">
+    <view zooming-state="default:8" id="gantt-chart">
         <field id="tpd3" name="名前" width="206" order="0"/>
         <field id="tpd4" name="開始日" width="109" order="1"/>
         <field id="tpd5" name="終了日" width="109" order="2"/>
@@ -10,7 +10,7 @@
         <field id="1" name="役割" width="86" order="1"/>
     </view>
     <!-- -->
-    <calendars>
+    <calendars base-id="なし">
         <day-types>
             <day-type id="0"/>
             <day-type id="1"/>
@@ -19,6 +19,13 @@
             <overriden-day-types/>
             <days/>
         </day-types>
+        <date year="2017" month="12" date="28" type="HOLIDAY" color="#808080"/>
+        <date year="2017" month="12" date="29" type="HOLIDAY"/>
+        <date year="2017" month="12" date="30" type="HOLIDAY"/>
+        <date year="2017" month="12" date="31" type="HOLIDAY"/>
+        <date year="2018" month="1" date="1" type="HOLIDAY"/>
+        <date year="2018" month="1" date="2" type="HOLIDAY"/>
+        <date year="2018" month="1" date="3" type="HOLIDAY"/>
     </calendars>
     <tasks empty-milestones="true">
         <taskproperties>
@@ -33,7 +40,7 @@
             <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
         </taskproperties>
-        <task id="58" name="BookChain" meeting="false" start="2017-02-01" duration="272" complete="29" expand="true">
+        <task id="58" name="BookChain" meeting="false" start="2017-02-01" duration="267" complete="29" expand="true">
             <task id="0" name="要件管理" meeting="false" start="2017-05-10" duration="11" complete="100" expand="true">
                 <task id="9" name="コンセプトペーパー作成" color="#8cb6ce" meeting="false" start="2017-05-10" duration="1" complete="100" expand="true"/>
                 <task id="10" name="要件仕様の定義" color="#8cb6ce" meeting="false" start="2017-05-10" duration="11" complete="100" expand="true"/>
@@ -55,8 +62,8 @@
                 <task id="18" name="開発環境検討" color="#8cb6ce" meeting="false" start="2017-10-31" duration="1" complete="100" expand="true"/>
                 <task id="19" name="仕様決定・作業見積もり・計画書" color="#8cb6ce" meeting="false" start="2017-10-31" duration="1" complete="100" expand="true"/>
             </task>
-            <task id="5" name="システム開発" meeting="false" start="2017-11-01" duration="55" complete="7" expand="true">
-                <task id="21" name="クライアントサイド" meeting="false" start="2017-11-07" duration="25" complete="25" expand="false">
+            <task id="5" name="システム開発" meeting="false" start="2017-11-01" duration="50" complete="7" expand="true">
+                <task id="21" name="クライアントサイド" meeting="false" start="2017-11-07" duration="25" complete="25" expand="true">
                     <task id="22" name="トップ" color="#8cb6ce" meeting="false" start="2017-11-07" duration="1" complete="100" expand="true"/>
                     <task id="59" name="書籍データ取得(Web API)" color="#8cb6ce" meeting="false" start="2017-11-08" duration="4" complete="100" expand="true"/>
                     <task id="24" name="書籍登録" color="#8cb6ce" meeting="false" start="2017-11-14" duration="6" complete="100" expand="true"/>
@@ -91,7 +98,7 @@
                 <task id="48" name="REST-ChainCode間ゲートウェイ" meeting="false" start="2017-11-01" duration="22" complete="0" expand="false">
                     <task id="61" name="データ通信" meeting="false" start="2017-11-01" duration="22" complete="0" expand="true"/>
                 </task>
-                <task id="30" name="REST API" meeting="false" start="2017-12-12" duration="20" complete="0" expand="true">
+                <task id="30" name="REST API" meeting="false" start="2017-12-12" duration="15" complete="0" expand="false">
                     <task id="103" name="ログイン" meeting="false" start="2018-01-08" duration="1" complete="0" expand="true"/>
                     <task id="32" name="会員情報管理" meeting="false" start="2017-12-12" duration="5" complete="0" expand="true">
                         <task id="34" name="取得" meeting="false" start="2017-12-12" duration="4" complete="0" expand="true"/>
@@ -125,7 +132,7 @@
             <task id="99" name="冬休み開始" color="#8cb6ce" meeting="true" start="2017-12-18" duration="0" complete="0" expand="true"/>
             <task id="100" name="冬休み終了" color="#8cb6ce" meeting="true" start="2018-01-08" duration="0" complete="0" expand="true"/>
             <task id="57" name="完成予定" color="#8cb6ce" meeting="true" start="2018-01-31" duration="0" complete="0" expand="true"/>
-            <task id="7" name="ドキュメント作成" meeting="false" start="2017-02-01" duration="272" complete="0" expand="false">
+            <task id="7" name="ドキュメント作成" meeting="false" start="2017-02-01" duration="267" complete="0" expand="false">
                 <task id="54" name="プレゼン資料" meeting="false" start="2018-02-01" duration="11" complete="0" expand="true"/>
                 <task id="55" name="ソフトウェアマニュアル" meeting="false" start="2017-02-01" duration="11" complete="0" expand="true"/>
             </task>
