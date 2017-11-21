@@ -2,12 +2,12 @@
 
 ## Ownership Schema
 
-| name      | type         | desc    |
-| --------- | ------------ | ------- |
-| owner     | User.Locator | id@host |
-| isbn      | ISBN13       |         |
-| createdAt | ISO8601      |         |
-| deletedAt | ISO8601?     |         |
+| name      | type         | desc                               |
+| --------- | ------------ | ---------------------------------- |
+| owner     | User.Locator | 所有者                             |
+| isbn      | ISBN13       | 登録されている本のISBNコード       |
+| createdAt | ISO8601      | 登録日時                           |
+| deletedAt | ISO8601?     | 削除日時（削除されている場合のみ） |
 
 ### JSON Sample
 
@@ -23,16 +23,16 @@
 
 ## List Ownership
 
-ユーザーの検索を行い、条件に一致した所有情報のリストを返却する。
+条件に一致した所有情報のリストを返却する。
 
 ### Arguments
 
-| name   | type          | default | description             |
-| ------ | ------------- | ------- | ----------------------- |
-| owner  | User.Locator? | -       |                         |
-| isbn   | ISBN13?       | -       |                         |
-| limit  | Int?          | -       | 取得最大件数            |
-| offset | Int?          | -       | 何件目から取得するか    |
+| name   | type          | default     | description          |
+| ------ | ------------- | ----------- | -------------------- |
+| owner  | User.Locator? | `undefined` | 所有者で絞り込む     |
+| isbn   | ISBN13?       | `undefined` | 書籍で絞り込む       |
+| limit  | Int?          | `undefined` | 取得最大件数         |
+| offset | Int?          | `undefined` | 何件目から取得するか |
 
 ### Definition
 
@@ -46,7 +46,18 @@
 
 ## Create Ownership
 
-not support
+新規に所有書籍を登録する。
+
+### Arguments
+
+| name  | type         | default | description |
+| ----- | ------------ | ------- | ----------- |
+| owner | User.Locator | -       |             |
+| isbn  | ISBN13       | -       |             |
+
+### Definition
+
+`POST /ownership`
 
 ***
 
@@ -58,24 +69,22 @@ not support
 
 ## Retrieve Ownership
 
-URL内で指定されたIDのユーザーを返却する。
-
-### Arguments
-
-| name | type    | method      |
-| ---- | ------- | ------------|
-| id   | User.ID | PathParam   |
-
-### Definition
-
-`GET /users/{id}`
-
-### Example Request
-
-`$ curl http://domain/users/{id}`
+not support
 
 ***
 
 ## Delete Ownership
 
-not support
+登録されている所有書籍を削除する。
+内部的には `deletedAt` が挿入されるだけ。
+
+### Arguments
+
+| name  | type         | default | description |
+| ----- | ------------ | ------- | ----------- |
+| owner | User.Locator | -       |             |
+| isbn  | ISBN13       | -       |             |
+
+### Definition
+
+`DELETE /ownership`
