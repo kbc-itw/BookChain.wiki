@@ -31,13 +31,13 @@
 
 ### Arguments
 
-| name     | type          | default | method     | description             |
-| -------- | ------------- | ------- | ---------- | ----------------------- |
-| owner    | User.Locator? | -       | QueryParam |                         |
-| borrower | User.Locator? | -       | QueryParam |                         |
-| isbn     | ISBN13?       | -       | QueryParam |                         |
-| limit    | Int?          | -       | QueryParam | 取得最大件数            |
-| offset   | Int?          | -       | QueryParam | 何件目から取得するか    |
+| name     | type          | default     | description             |
+| -------- | ------------- | ----------- | ----------------------- |
+| owner    | User.Locator? | `undefined` |                         |
+| borrower | User.Locator? | `undefined` |                         |
+| isbn     | ISBN13?       | `undefined` |                         |
+| limit    | Int?          | `undefined` | 取得最大件数            |
+| offset   | Int?          | `undefined` | 何件目から取得するか    |
 
 ### Definition
 
