@@ -11,7 +11,7 @@
 | lendAt     | ISO8601      | 貸出日時                   |
 | returnedAt | ISO8601?     | 返却日時                   |
 
-### Sample
+### JSON Sample
 
 ```json
 {
