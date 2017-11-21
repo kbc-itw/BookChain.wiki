@@ -9,7 +9,7 @@
 | host    | String       | 該当ユーザーが使用している認証サーバのドメイン |
 | name    | String       | 50文字までの任意の文字列                       |
 
-### SubType
+### SubType (String Literal)
 
 | name         | regexp              | sample                  |
 | ------------ | ------------------- | ----------------------- |
