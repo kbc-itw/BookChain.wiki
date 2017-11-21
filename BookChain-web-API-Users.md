@@ -27,6 +27,8 @@
 }
 ```
 
+***
+
 ## List Users
 
 ユーザーの検索を行い、条件に一致したユーザーのリストを返却する。
@@ -47,13 +49,19 @@
 
 `$ curl http://domain/users`
 
+***
+
 ## Create a User
 
 not support
 
+***
+
 ## Update a User
 
 not support
+
+***
 
 ## Retrieve a User
 
@@ -72,6 +80,8 @@ URL内で指定されたIDのユーザーを返却する。
 ### Example Request
 
 `$ curl http://domain/users/{id}`
+
+***
 
 ## Delete a User
 
