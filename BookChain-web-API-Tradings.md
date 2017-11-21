@@ -1,6 +1,6 @@
 貸し借りの記録に関する情報です。
 
-## Trade Schema
+## Trading Schema
 
 | name       | type         | desc                       |
 | ---------- | ------------ | -------------------------- |
@@ -25,7 +25,7 @@
 
 ***
 
-## List Trades
+## List Tradings
 
 ユーザーの検索を行い、条件に一致したユーザーのリストを返却する。
 
@@ -49,19 +49,19 @@
 
 ***
 
-## Create a Trade
+## Create a Trading
 
 not support
 
 ***
 
-## Update a Trade
+## Update a Trading
 
 not support
 
 ***
 
-## Retrieve a Trade
+## Retrieve a Trading
 
 URL内で指定されたIDの取引情報を返却する。
 
@@ -79,6 +79,6 @@ no arguments required
 
 ***
 
-## Delete a Trade
+## Delete a Trading
 
 [issue #34](https://github.com/kbc-itw/BookChain/issues/34)
