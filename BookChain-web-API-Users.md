@@ -35,11 +35,11 @@
 
 ### Arguments
 
-| name        | type    | default | description             |
-| ----------- | ------- | ------- | ----------------------- |
-| name        | String? | -       | 表示名で検索（完全一致）|
-| limit       | Int?    | -       | 取得最大件数            |
-| offset      | Int?    | -       | 何件目から取得するか    |
+| name        | type    | default     | description             |
+| ----------- | ------- | ----------- | ----------------------- |
+| name        | String? | `undefined` | 表示名で検索（完全一致）|
+| limit       | Int?    | `undefined` | 取得最大件数            |
+| offset      | Int?    | `undefined` | 何件目から取得するか    |
 
 ### Definition
 
@@ -69,9 +69,9 @@ URL内で指定されたIDのユーザーを返却する。
 
 ### Arguments
 
-| name | type    | method      |
-| ---- | ------- | ----------- |
-| id   | User.ID | PathParam   |
+| name | type    | method       |
+| ---- | ------- | ------------ |
+| id   | User.ID | PathVariable |
 
 ### Definition
 
