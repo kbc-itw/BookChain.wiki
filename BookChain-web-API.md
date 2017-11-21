@@ -6,4 +6,4 @@
 | [User-Lendings]()                                                           | /users/{id}/lendings/   |
 | [User-Borrowings]()                                                         | /users/{id}/borrowings/ |
 | [Ownership]()                                                               | /ownership/             |
-| [Tradings]()                                                                | /tradings/              |
+| [Tradings](https://github.com/kbc-itw/BookChain/wiki/BookChain-web-API-Tradings)                                                                | /tradings/              |
