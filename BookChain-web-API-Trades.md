@@ -9,7 +9,7 @@
 | borrower   | User.Locator | 本を借りる人               |
 | isbn       | ISBN13       | 対象となる本               |
 | lendAt     | ISO8601      | 貸出日時                   |
-| returnedAt | ISO8601      | 返却日時                   |
+| returnedAt | ISO8601?     | 返却日時                   |
 
 ### Sample
 
