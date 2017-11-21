@@ -1,0 +1,84 @@
+貸し借りの記録に関する情報です。
+
+## Trade Schema
+
+| name       | type         | desc                       |
+| ---------- | ------------ | -------------------------- |
+| id         | Int          | この取引を一意に識別するID |
+| owner      | User.Locator | 本の所有者                 |
+| borrower   | User.Locator | 本を借りる人               |
+| isbn       | ISBN13       | 対象となる本               |
+| lendAt     | ISO8601      | 貸出日時                   |
+| returnedAt | ISO8601      | 返却日時                   |
+
+### Sample
+
+```json
+{
+    "id": 151,
+    "owner": "huruikagi@kbc-itw.net",
+    "borrower": "taro@stu.kawahara.ac.jp",
+    "isbn": "9784873114675",
+    "lendAt": "2017-11-21T03:30:29.024Z",
+}
+```
+
+***
+
+## List Trades
+
+ユーザーの検索を行い、条件に一致したユーザーのリストを返却する。
+
+### Arguments
+
+| name     | type          | default | method     | description             |
+| -------- | ------------- | ------- | ---------- | ----------------------- |
+| owner    | User.Locator? | -       | QueryParam |                         |
+| borrower | User.Locator? | -       | QueryParam |                         |
+| isbn     | ISBN13?       | -       | QueryParam |                         |
+| limit    | Int?          | -       | QueryParam | 取得最大件数            |
+| offset   | Int?          | -       | QueryParam | 何件目から取得するか    |
+
+### Definition
+
+`GET /users`
+
+### Example Request
+
+`$ curl http://domain/trades`
+
+***
+
+## Create a Trade
+
+not support
+
+***
+
+## Update a Trade
+
+not support
+
+***
+
+## Retrieve a Trade
+
+URL内で指定されたIDの取引情報を返却する。
+
+### Arguments
+
+no arguments required
+
+### Definition
+
+`GET /trades/{id}`
+
+### Example Request
+
+`$ curl http://domain/trades/{id}`
+
+***
+
+## Delete a Trade
+
+[issue #34](https://github.com/kbc-itw/BookChain/issues/34)
