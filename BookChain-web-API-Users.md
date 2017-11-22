@@ -35,11 +35,13 @@
 
 ### Arguments
 
-| name        | type    | default     | description             |
-| ----------- | ------- | ----------- | ----------------------- |
-| name        | String? | `undefined` | 表示名で検索（完全一致）|
-| limit       | Int?    | `undefined` | 取得最大件数            |
-| offset      | Int?    | `undefined` | 何件目から取得するか    |
+| name        | type     | default     | description             |
+| ----------- | -------- | ----------- | ----------------------- |
+| id          | User.ID? | `undefined` | IDで検索                |
+| host        | String?  | `undefined` | ドメインで検索          |
+| name        | String?  | `undefined` | 表示名で検索（完全一致）|
+| limit       | Int?     | `undefined` | 取得最大件数            |
+| offset      | Int?     | `undefined` | 何件目から取得するか    |
 
 ### Definition
 
@@ -71,15 +73,16 @@ URL内で指定されたIDのユーザーを返却する。
 
 | name | type    | method       |
 | ---- | ------- | ------------ |
+| host | String  | PathVariable |
 | id   | User.ID | PathVariable |
 
 ### Definition
 
-`GET /users/{id}`
+`GET /users/{host}/{id}`
 
 ### Example Request
 
-`$ curl http://domain/users/{id}`
+`$ curl http://domain/users/{host}/{id}`
 
 ***
 
