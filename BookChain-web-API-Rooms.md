@@ -14,10 +14,10 @@
 
 ### SubType
 
-| name         | regexp              | sample             |
-| ------------ | ------------------- | ------------------ |
-| Room.Purpose | `^rental$|^return$` | rental             |
-| Room.Key     |                     | spoihgwp0hgwq93yq2 |
+| name         | regexp               | sample             |
+| ------------ | -------------------- | ------------------ |
+| Room.Purpose | `^rental$\|^return$` | rental             |
+| Room.Key     |                      | spoihgwp0hgwq93yq2 |
 
 ### JSON Sample
 
