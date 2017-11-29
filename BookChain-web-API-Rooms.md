@@ -5,7 +5,7 @@
 | name      | type          | desc |
 | --------- | ------------- | ---- |
 | id        | Int           |      |
-| host      | String        |      |
+| host      | FQDN          |      |
 | purpose   | Room.Purpose  |      |
 | inviter   | User.Locator  |      |
 | guest     | User.Locator? |      |
@@ -17,7 +17,7 @@
 | name         | regexp               | sample             |
 | ------------ | -------------------- | ------------------ |
 | Room.Purpose | `^rental$\|^return$` | rental             |
-| Room.Key     |                      | spoihgwp0hgwq93yq2 |
+| Room.Role    | `^inviter$\|^guest$` | inviter            |
 
 ### JSON Sample
 
@@ -54,18 +54,80 @@
 
 ```json
 {
-    "room": {
+    room: {
         "host": "kbc-itw.net",
         "id": 151235,
         "purpose": "rental",
         "inviter": "huruikagi@example.com",
-        "createdAt": "2017-11-22T07:16:55.316Z"
-    }
-}
+        "createdAt": "2017-11-22T07:16:55.316Z",
+    },
+    "inviteToken": "gw9gj=)t3poijt-09q3uit-9qgjp3q3"
 ```
 
 ***
 
 ## Access Web Socket
 
-see [Room.Connect](BookChain-web-API-Rooms.Connect)
+実際にWebSocket(STOMP)に接続して使う。
+
+### Definition
+
+`ws://domain/rooms/connect`
+
+![room-state](http://www.plantuml.com/plantuml/png/ZPJDIiD04CVlWRp37bKetdEGleTu41fGw0VKY7Xh4Y8DyQENLcahQarBKHeeehGQxSDiDqbFVGKtEodTf0jwIR8xl_z_PZEJv4-qmwfsMYgYQgLIoj6LfigIB6d7Mb55vAP5_ERIhsFZ7Pi-DXlnbJuRBZRjfM_7wFxE0ShbzX2n-iHpoO-5zIS5BSmX6JlpxsvGRyXIEbQee5q4eMYW1sCZgbd1TJ_yQ0CHk_8APXyu7RfIn3fPMeMPDzGTTYQ1xMID0GHB5b84ECMI6ET7BYpYJQFXY7Yy7mF1pvv5BrTGcY8GKJX5g6MjUixiBuFM5EiJh7kyAknzKZghIYe2YOCDEwC2cYkGKmlAX9KOTBlHq5VGsP5Qtbfbz03RfdmINX-3AuB5X8t4nWYRpzXymyONDbyLkZ5Z0_M8ZHus1jYifxeau5CRgHRy0ywUyc_91h4wCIIcKmYzot2BMZjyw6_8MLBwqR1NpbwJk0o84NSSD6ypB1qCDavm5tTWFhidexjO29Gu2L3h91oRb9XNomNwV_W5 "room-state")
+
+### Inviter
+
+#### 1. 接続
+
+エンドポイント `ws://domain/rooms/connect/` に WebSocketを通して接続を行う。
+接続時に以下のパラメタを設定する。
+
+| name    | type         | description      |
+| ------- | ------------ | ---------------- |
+| id      | Int          | 接続先の部屋のID |
+| locator | User.Locator | 自身を示す文字列 |
+| role    | Room.Role    |                  |
+
+#### 2. ゲスト情報の受け取り
+
+socketを通じてゲストの情報が送信されてくるのを待ち、情報を受け取る。
+
+#### 3. 取引（提案）情報の受け取り
+
+socketを通じて取引情報（未確定）が送信されてくるのを待ち、情報を受け取る。
+
+#### 4. 承認メッセージの送信
+
+socketを通して承認か非承認かのメッセージを送信する。
+
+#### 5. 取引（確定）情報の受け取り
+
+socketを通じて取引情報（確定）が送信されてくるのを待ち、情報を受け取る。
+
+### Guest
+
+#### 1. 接続
+
+エンドポイント `ws://domain/rooms/connect/` に接続
+
+接続時に以下のパラメタを設定する。
+
+| name          | type         | description      |
+| ------------- | ------------ | ---------------- |
+| id            | Int          | 接続先の部屋のID |
+| locator       | User.Locator | 自身を示す文字列 |
+| role          | `"borrower"` | 固定             |
+| inviteToken   | String       |                  |
+
+#### 2. 部屋情報の受け取り
+
+socketを通じて部屋情報・招待した人の情報が送信されてくるのを待ち、受け取る。
+
+#### 3. 図書情報の送信
+
+#### 4. 取引（提案）情報の受け取り
+
+#### 5. 承認メッセージの送信
+
+#### 6. 取引（確定）情報の受け取り
