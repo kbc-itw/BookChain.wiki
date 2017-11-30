@@ -4,7 +4,7 @@
 
 | name       | type         | desc                       |
 | ---------- | ------------ | -------------------------- |
-| id         | Int          | この取引を一意に識別するID |
+| id         | UUID         | この取引を一意に識別するID |
 | owner      | User.Locator | 本の所有者                 |
 | borrower   | User.Locator | 本を借りる人               |
 | isbn       | ISBN13       | 対象となる本               |
@@ -15,7 +15,7 @@
 
 ```json
 {
-    "id": 151,
+    "id": "b6e59e77-b989-4b09-a99b-40865035c83d",
     "owner": "huruikagi@kbc-itw.net",
     "borrower": "taro@stu.kawahara.ac.jp",
     "isbn": "9784873114675",
@@ -69,7 +69,7 @@ URL内で指定されたIDの取引情報を返却する。
 
 | name | type | default | description |
 | ---- | ---- | ------- | ----------- |
-| id   | Int  | -       |             |
+| id   | UUID | -       |             |
 
 ### Definition
 
