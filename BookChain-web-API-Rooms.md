@@ -48,7 +48,7 @@
 
 ### Response
 
-作成した接続に必要な情報を
+作成した部屋に接続するために必要な情報を返却します。
 
 #### Sample JSON
 
@@ -62,7 +62,6 @@
         "createdAt": "2017-11-22T07:16:55.316Z",
     },
     "inviteToken": "gw9gj=)t3poijt-09q3uit-9qgjp3q3"
-}
 ```
 
 ***
@@ -131,6 +130,19 @@ socketを通して承認か非承認かのメッセージを送信する。
 
 socketを通じて取引情報（確定）が送信されてくるのを待ち、情報を受け取る。
 
+```json
+{
+    "action": "COMMITED",
+    "data": {
+        "id": 151,
+        "owner": "huruikagi@kbc-itw.net",
+        "borrower": "taro@stu.kawahara.ac.jp",
+        "isbn": "9784873114675",
+        "lendAt": "2017-11-21T03:30:29.024Z",
+    }
+}
+```
+
 ### Guest
 
 #### 1. 接続
@@ -143,7 +155,7 @@ socketを通じて取引情報（確定）が送信されてくるのを待ち�
 | ------------- | ------------ | ---------------- |
 | id            | Int          | 接続先の部屋のID |
 | locator       | User.Locator | 自身を示す文字列 |
-| role          | `"borrower"` | 固定             |
+| role          | Room.Role    |                  |
 | inviteToken   | String       |                  |
 
 #### 2. 部屋情報の受け取り
