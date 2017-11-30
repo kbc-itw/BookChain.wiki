@@ -4,7 +4,7 @@
 
 | name      | type          | desc |
 | --------- | ------------- | ---- |
-| id        | Int           |      |
+| id        | UUID          |      |
 | host      | FQDN          |      |
 | purpose   | Room.Purpose  |      |
 | inviter   | User.Locator  |      |
@@ -24,7 +24,7 @@
 ```json
 {
     "host": "kbc-itw.net",
-    "id": 151235,
+    "id": "6397a19a-bc25-4d73-9dad-98187c1eb698",
     "purpose": "rental",
     "inviter": "huruikagi@example.com",
     "guest": "taro@kbc-itw.net",
@@ -56,7 +56,7 @@
 {
     "room": {
         "host": "kbc-itw.net",
-        "id": 151235,
+        "id": "6397a19a-bc25-4d73-9dad-98187c1eb698",
         "purpose": "rental",
         "inviter": "huruikagi@example.com",
         "createdAt": "2017-11-22T07:16:55.316Z",
@@ -86,7 +86,7 @@ WebSocketに接続して取引を行う。
 
 | name    | type         | description      |
 | ------- | ------------ | ---------------- |
-| id      | Int          | 接続先の部屋のID |
+| id      | UUID         | 接続先の部屋のID |
 | locator | User.Locator | 自身を示す文字列 |
 | role    | Room.Role    |                  |
 
@@ -135,7 +135,7 @@ socketを通じて取引情報（確定）が送信されてくるのを待ち�
 {
     "action": "COMMITED",
     "data": {
-        "id": 151,
+        "id": "b6e59e77-b989-4b09-a99b-40865035c83d",
         "owner": "huruikagi@kbc-itw.net",
         "borrower": "taro@stu.kawahara.ac.jp",
         "isbn": "9784873114675",
@@ -154,7 +154,7 @@ socketを通じて取引情報（確定）が送信されてくるのを待ち�
 
 | name          | type         | description      |
 | ------------- | ------------ | ---------------- |
-| id            | Int          | 接続先の部屋のID |
+| id            | UUID         | 接続先の部屋のID |
 | locator       | User.Locator | 自身を示す文字列 |
 | role          | Room.Role    |                  |
 | inviteToken   | String       |                  |
@@ -168,7 +168,7 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
     "action": "ENTRY_PERMITTED",
     "data": {
         "host": "kbc-itw.net",
-        "id": 151235,
+        "id": "6397a19a-bc25-4d73-9dad-98187c1eb698",
         "purpose": "rental",
         "inviter": "huruikagi@example.com",
         "guest": "taro@kbc-itw.net",
@@ -214,7 +214,7 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
 {
     "action": "COMMITED",
     "data": {
-        "id": 151,
+        "id": "b6e59e77-b989-4b09-a99b-40865035c83d",
         "owner": "huruikagi@kbc-itw.net",
         "borrower": "taro@stu.kawahara.ac.jp",
         "isbn": "9784873114675",
