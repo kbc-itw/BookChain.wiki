@@ -12,7 +12,7 @@
 | createdAt | ISO8601       |      |
 | closedAt  | ISO8601?      |      |
 
-### SubType
+### SubType (String Literal)
 
 | name         | regexp               | sample             |
 | ------------ | -------------------- | ------------------ |
@@ -54,7 +54,7 @@
 
 ```json
 {
-    room: {
+    "room": {
         "host": "kbc-itw.net",
         "id": 151235,
         "purpose": "rental",
@@ -68,7 +68,7 @@
 
 ## Access Web Socket
 
-実際にWebSocket(STOMP)に接続して使う。
+WebSocketに接続して取引を行う。
 
 ### Definition
 
@@ -93,13 +93,38 @@
 
 socketを通じてゲストの情報が送信されてくるのを待ち、情報を受け取る。
 
+```json
+{
+    "action": "USER_JOINED",
+    "data": "taro@kbc-itw.net"
+}
+```
+
 #### 3. 取引（提案）情報の受け取り
 
 socketを通じて取引情報（未確定）が送信されてくるのを待ち、情報を受け取る。
 
+```json
+{
+    "action": "PROPOSAL",
+    "data": {
+        "owner": "huruikagi@kbc-itw.net",
+        "borrower": "taro@stu.kawahara.ac.jp",
+        "isbn": "9784873114675"
+    }
+}
+```
+
 #### 4. 承認メッセージの送信
 
 socketを通して承認か非承認かのメッセージを送信する。
+
+```json
+{
+    "action": "RESPONSE_PROPOSAL",
+    "data": true
+}
+```
 
 #### 5. 取引（確定）情報の受け取り
 
@@ -124,10 +149,62 @@ socketを通じて取引情報（確定）が送信されてくるのを待ち�
 
 socketを通じて部屋情報・招待した人の情報が送信されてくるのを待ち、受け取る。
 
-#### 3. 図書情報の送信
+```json
+{
+    "action": "ENTRY_PERMITTED",
+    "data": {
+        "host": "kbc-itw.net",
+        "id": 151235,
+        "purpose": "rental",
+        "inviter": "huruikagi@example.com",
+        "guest": "taro@kbc-itw.net",
+        "createdAt": "2017-11-22T07:16:55.316Z",
+    }
+}
+```
+
+#### 3. 取引提案作成要求
+
+```json
+{
+    "action": "REQUEST_PROPOSAL",
+    "data": "9784774183671"
+}
+```
 
 #### 4. 取引（提案）情報の受け取り
 
+```json
+{
+    "action": "PROPOSAL",
+    "data": {
+        "owner": "huruikagi@kbc-itw.net",
+        "borrower": "taro@stu.kawahara.ac.jp",
+        "isbn": "9784873114675"
+    }
+}
+```
+
 #### 5. 承認メッセージの送信
 
+```json
+{
+    "action": "RESPONSE_PROPOSAL",
+    "data": true
+}
+```
+
 #### 6. 取引（確定）情報の受け取り
+
+```json
+{
+    "action": "COMMITED",
+    "data": {
+        "id": 151,
+        "owner": "huruikagi@kbc-itw.net",
+        "borrower": "taro@stu.kawahara.ac.jp",
+        "isbn": "9784873114675",
+        "lendAt": "2017-11-21T03:30:29.024Z",
+    }
+}
+```
