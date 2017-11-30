@@ -62,6 +62,7 @@
         "createdAt": "2017-11-22T07:16:55.316Z",
     },
     "inviteToken": "gw9gj=)t3poijt-09q3uit-9qgjp3q3"
+}
 ```
 
 ***
