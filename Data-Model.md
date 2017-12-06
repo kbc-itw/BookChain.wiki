@@ -13,6 +13,15 @@
 | locator     | [User.Locator](#user-content-userlocator)         | 全システム内でユーザーを一意に識別するための文字列 |
 | name        | [User.DisplayName](#user-content-userdisplayname) | ユーザーの表示名                                   |
 
+```json
+{
+    "locator": "huruikagi@kbc-itw.net",
+    "host": "kbc-itw.net",
+    "id": "huruikagi",
+    "name": "ふるいかぎ"
+}
+```
+
 ***
 
 ## 認証情報
@@ -33,6 +42,14 @@
 | createdAt | [ISO8601Datetime](#user-content-iso8601datetime)                | 登録日時 |
 | daletedAt | [ISO8601Datetime](#user-content-iso8601datetime) or `undefined` | 削除日時 |
 
+```json
+{
+    "owner": "huruikagi@kbc-itw.net",
+    "isbn": "9784873114675",
+    "createdAt": "2017-11-21T04:37:11.247Z"
+}
+```
+
 ***
 
 ## Trading
@@ -48,6 +65,16 @@
 | lendAt     | [ISO8601Datetime](#user-content-iso8601datetime)                | 貸出日時           |
 | returnedAt | [ISO8601Datetime](#user-content-iso8601datetime) or `undefined` | 返却日時           |
 
+```json
+{
+    "id": "b6e59e77-b989-4b09-a99b-40865035c83d",
+    "owner": "huruikagi@kbc-itw.net",
+    "borrower": "taro@stu.kawahara.ac.jp",
+    "isbn": "9784873114675",
+    "lendAt": "2017-11-21T03:30:29.024Z",
+}
+```
+
 ***
 
 ## Room
@@ -61,6 +88,18 @@
 | guest     | [User.Locator](#user-content-userlocator) or `undefined`        | 部屋に招待されたユーザー |
 | createdAt | [ISO8601Datetime](#user-content-iso8601datetime)                | 部屋の作成日時           |
 | closedAt  | [ISO8601Datetime](#user-content-iso8601datetime) or `undefined` | 部屋の終了日時           |
+
+```json
+{
+    "host": "kbc-itw.net",
+    "id": "6397a19a-bc25-4d73-9dad-98187c1eb698",
+    "purpose": "rental",
+    "inviter": "huruikagi@example.com",
+    "guest": "taro@kbc-itw.net",
+    "createdAt": "2017-11-22T07:16:55.316Z",
+    "closedAt": "2017-11-22T07:17:42.961Z"
+}
+```
 
 ***
 
