@@ -1,10 +1,12 @@
 ## findUserByLocator
 
+指定された locator で表される、単一のユーザー情報を取得します。
+
 ### Args 
 
 | index | (name)  | type                                                | desc       |
 | ----- | ------- | --------------------------------------------------- | ---------- |
-| 0     | method  | "findUserByLocator"                                 | メソッド名 |
+| 0     | method  | "getUser"                                           | メソッド名 |
 | 1     | locator | [User.Locator](Data-Model#user-content-userlocator) |            |
 
 ### Response
@@ -13,33 +15,20 @@
 
 ***
 
-## findUsersByHostname
+## findUsers
+
+指定した条件に合致するユーザー情報の一覧を取得します。
 
 ### Args
 
-| index | (name) | type                                 | desc                   |
-| ----- | ------ | ------------------------------------ | ---------------------- |
-| 0     | method | "findUsersByHostname"                | メソッド名             |
-| 1     | host   | [FQDN](Data-Model#user-content-fqdn) | 認証サーバーのドメイン |
-| 2     | limit  | Integer                              |                        |
-| 3     | offset | Integer                              |                        |
-
-### Response
-
-Array of [User](Data-Model#user-content-user)
-
-***
-
-## findUsersByUsername
-
-### Args
-
-| index | (name) | type                                                        | desc             |
-| ----- | ------ | ----------------------------------------------------------- | ---------------- |
-| 0     | method | "findUsersByUsername"                                       | メソッド名       |
-| 1     | name   | [User.DisplayName](Data-Model#user-content-userdisplayname) | ユーザーの表示名 |
-| 2     | limit  | Integer                                                     |                  |
-| 3     | offset | Integer                                                     |                  |
+| index | (name) | type                                                                       | desc                   |
+| ----- | ------ | -------------------------------------------------------------------------- | ---------------------- |
+| 0     | method | "getUsersList"                                                             | メソッド名             |
+| 1     | host   | [FQDN](Data-Model#user-content-fqdn) or EmptyString                        | 認証サーバーのドメイン |
+| 2     | id     | [User.LocalID](Data-Model#user-content-userlocalid) or EmptyString         |                        |
+| 3     | name   | [User.DisplayName](Data-Model#user-content-userdisplayname) or EmptyString |                        |
+| 4     | limit  | IntegerString or EmptyString                                               |                        |
+| 5     | offset | IntegerString or EmptyString                                               |                        |
 
 ### Response
 
