@@ -121,7 +121,7 @@ IDと違い、他のユーザーと重複して構いません。
 
 ## UUID
 
-String Literal
+(String Literal)
 
 [Wikipedia: UUID](https://ja.wikipedia.org/wiki/UUID)
 
