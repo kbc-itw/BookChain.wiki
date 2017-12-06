@@ -1,3 +1,7 @@
+システム内でやり取りされるデータ
+
+***
+
 ## User
 
 認証情報を含まない、一般に公開されるユーザー情報です。
@@ -65,7 +69,7 @@
 + 半角アルファベットと、アンダーバーのみ使用可能
 + 同一ホスト内で重複不可
 
-## User.DisplayName
+### User.DisplayName
 
 ユーザーの表示名となる文字列です。
 IDと違い、他のユーザーと重複して構いません。
@@ -75,7 +79,7 @@ IDと違い、他のユーザーと重複して構いません。
 + 1文字以上50文字以下の任意の文字列
 + 変更可能
 
-## FQDN
+### FQDN
 
 そのユーザーが登録したサーバーのFQDN文字列です。
 
@@ -83,14 +87,14 @@ IDと違い、他のユーザーと重複して構いません。
 
 参照：[Symantec/ Security Response/ Glossary/ FQDN (fully qualified domain name)](https://www.symantec.com/security_response/glossary/define.jsp?letter=f&word=fqdn-fully-qualified-domain-name)
 
-## User.Locator
+### User.Locator
 
 登録したユーザーのFQDNと、LocalIDを組み合わせた文字列です。
 システム内でユーザーを一意に識別するために利用されます。
 
 `LocalID@FQDN`
 
-## ISBN13
+### ISBN13
 
 (String Literal)
 
@@ -99,7 +103,7 @@ IDと違い、他のユーザーと重複して構いません。
 + ISBN10は13桁に変換（規則があるらしい）して保持
 + ハイフン等を除いた、数字だけの文字列で保持
 
-## ISO8601DateTime
+### ISO8601DateTime
 
 (String Literal)
 
