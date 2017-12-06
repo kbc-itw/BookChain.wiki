@@ -236,9 +236,9 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
 
 ```json
 {
-    "action": "INVALID_ACTION"
+    "action": "INVALID_ACTION",
     "data": {
-        "youSend": { "action": "REQUEST_PROPOSAL", data: "9784774183671" },
+        "youSend": { "action": "REQUEST_PROPOSAL", "data": "9784774183671" },
         "message": "REQUEST_PROPOSALがなんか２回目きた、的なこと"
     }
 }
