@@ -2,36 +2,7 @@
 
 ## Room Schema
 
-| name      | type          | desc |
-| --------- | ------------- | ---- |
-| id        | UUID          |      |
-| host      | FQDN          |      |
-| purpose   | Room.Purpose  |      |
-| inviter   | User.Locator  |      |
-| guest     | User.Locator? |      |
-| createdAt | ISO8601       |      |
-| closedAt  | ISO8601?      |      |
-
-### SubType (String Literal)
-
-| name         | regexp               | sample             |
-| ------------ | -------------------- | ------------------ |
-| Room.Purpose | `^rental$\|^return$` | rental             |
-| Room.Role    | `^inviter$\|^guest$` | inviter            |
-
-### JSON Sample
-
-```json
-{
-    "host": "kbc-itw.net",
-    "id": "6397a19a-bc25-4d73-9dad-98187c1eb698",
-    "purpose": "rental",
-    "inviter": "huruikagi@example.com",
-    "guest": "taro@kbc-itw.net",
-    "createdAt": "2017-11-22T07:16:55.316Z",
-    "closedAt": "2017-11-22T07:17:42.961Z"
-}
-```
+[データモデル設計：Room](Data-Model#user-content-room)
 
 ***
 
@@ -41,10 +12,10 @@
 
 ### Arguments
 
-| name    | type         | default | description |
-| ------- | ------------ | ------- | ----------- |
-| purpose | Room.Purpose | -       |             |
-| inviter | User.Locator | -       |             |
+| name    | type                                                | default | description |
+| ------- | --------------------------------------------------- | ------- | ----------- |
+| purpose | [Room.Purpose](Data-Model#user-content-roompurpose) | -       |             |
+| inviter | [User.Locator](Data-Model#user-content-userlocator) | -       |             |
 
 ### Response
 
@@ -84,11 +55,11 @@ WebSocketに接続して取引を行う。
 エンドポイント `ws://domain/rooms/connect/` に WebSocketを通して接続を行う。
 接続時に以下のパラメタを設定する。
 
-| name    | type         | description      |
-| ------- | ------------ | ---------------- |
-| id      | UUID         | 接続先の部屋のID |
-| locator | User.Locator | 自身を示す文字列 |
-| role    | Room.Role    |                  |
+| name    | type                                                | description      |
+| ------- | --------------------------------------------------- | ---------------- |
+| id      | [UUID](Data-Model#user-content-uuid)                | 接続先の部屋のID |
+| locator | [User.Locator](Data-Model#user-content-userlocator) | 自身を示す文字列 |
+| role    | [Room.Role](Data-Model#user-content-roomrole)       |                  |
 
 #### 2. ゲスト情報の受け取り
 
@@ -222,3 +193,30 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
     }
 }
 ```
+
+### 取引中のキャンセル
+
+#### クライアントからのキャンセル要求
+
+サーバー側の状態が、『確定』以外のときに、
+任意のタイミングで、それぞれのクライアントが送信できます。
+
+```json
+{
+    "action": "CANCEL_REQUEST"
+}
+```
+
+#### サーバーからのキャンセル通知
+
+```json
+{
+    "action": "ROOM_CLOSED",
+    "data": "（なんか理由を表す文字列）"
+}
+```
+
++ `"INVITER_SEND_CANSEL_REQUEST"`
++ `"GUEST_SEND_CANSEL_REQUEST"`
++ `"ROOM_TIMEOUT"`
++ `"SERVER_INTERNAL_ERROR_OCCUERRD"`
