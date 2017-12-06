@@ -93,8 +93,7 @@ socketを通して承認か非承認かのメッセージを送信する。
 
 ```json
 {
-    "action": "RESPONSE_PROPOSAL",
-    "data": true
+    "action": "APPROVE_PROPOSAL"
 }
 ```
 
@@ -174,8 +173,7 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
 
 ```json
 {
-    "action": "RESPONSE_PROPOSAL",
-    "data": true
+    "action": "APPROVE_PROPOSAL"
 }
 ```
 
