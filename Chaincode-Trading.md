@@ -1,3 +1,5 @@
+# Chaincode Trading
+
 ## getTrading
 
 指定されたID値を持つ取引情報を取得します。
@@ -34,6 +36,8 @@
 貸出情報を登録します。
 成功時、 `id` および `lendAt` Chaincode内で自動生成されます。
 
+### Args
+
 | index | (name)   | type                                                | desc       |
 | ----- | -------- | --------------------------------------------------- | ---------- |
 | 0     | method   | `"createTrading"`                                   | メソッド名 |
@@ -48,6 +52,8 @@
 指定した貸出情報を返却済みとして更新します。
 成功時、 `returnedAt` がChaincode内で自動生成され付与されます。
 
+### Args
+
 | index | (name) | type                                 | desc |
 | ----- | ------ | ------------------------------------ | ---- |
 | 0     | method | `"markTradingReturned"`              |      |
@@ -58,6 +64,8 @@
 ## canselTrading
 
 **TODO** どうしよ
+
+### Args
 
 | index | (name) | type                                 | desc |
 | ----- | ------ | ------------------------------------ | ---- |
