@@ -32,7 +32,7 @@
         "inviter": "huruikagi@example.com",
         "createdAt": "2017-11-22T07:16:55.316Z",
     },
-    "inviteToken": "gw9gj=)t3poijt-09q3uit-9qgjp3q3"
+    "inviteToken": "JUGt2HUkqFTUfkyuC0MfmSN9BCdZPKDTSdOY"
 }
 ```
 
@@ -122,12 +122,12 @@ socketを通じて取引情報（確定）が送信されてくるのを待ち�
 
 接続時に以下のパラメタを設定する。
 
-| name          | type         | description      |
-| ------------- | ------------ | ---------------- |
-| id            | UUID         | 接続先の部屋のID |
-| locator       | User.Locator | 自身を示す文字列 |
-| role          | Room.Role    |                  |
-| inviteToken   | String       |                  |
+| name          | type                                                        | description      |
+| ------------- | ----------------------------------------------------------- | ---------------- |
+| id            | [UUID](Data-Model#user-content-uuid)                        | 接続先の部屋のID |
+| locator       | [User.Locator](Data-Model#user-content-userlocator)         | 自身を示す文字列 |
+| role          | [Room.Role](Data-Model#user-content-roomrole)               |                  |
+| inviteToken   | [Room.InviteToken](Data-Model#user-content-roominvitetoken) |                  |
 
 #### 2. 部屋情報の受け取り
 
@@ -217,6 +217,6 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
 + `"INVITER_SEND_CANCEL_REQUEST"`
 + `"GUEST_SEND_CANCEL_REQUEST"`
 + `"INVITER_DISCONNECTED"`
-+ `"GUEST_DISCONNECTED"`
++ `"GUIEST_DISCONNECTED"`
 + `"ROOM_TIMEOUT"`
 + `"SERVER_INTERNAL_ERROR_OCCURRED"`
