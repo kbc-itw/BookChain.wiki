@@ -1,0 +1,129 @@
+## User
+
+認証情報を含まない、一般に公開されるユーザー情報です。
+
+| カラム名    | 型名                                              | 備考 |
+| ----------- | ------------------------------------------------- | ---- |
+| id          | [User.LocalID](#user-content-userlocalid)         |      |
+| host        | [FQDN](#user-content-fqdn)                        |      |
+| locator     | [User.Locator](#user-content-userlocator)         |      |
+| name        | [User.DisplayName](#user-content-userdisplayname) |      |
+
+***
+
+## User.LocalID
+
+(String Literal)
+
+同一ドメイン内でユニークな文字列で、ユーザーが登録時に指定することができます。
+（現在のところ）登録後の変更はできないようにしています。
+
+`^[a-zA-Z_]{4,15}$`
+
++ 4文字以上15文字以下
++ 半角アルファベットと、アンダーバーのみ使用可能
++ 同一ホスト内で重複不可
+
+***
+
+## User.DisplayName
+
+(String Literal)
+
+ユーザーの表示名となる文字列です。
+IDと違い、他のユーザーと重複して構いません。
+
+`^.{1,50}$`
+
++ 1文字以上50文字以下の任意の文字列
++ 変更可能
+
+***
+
+## FQDN
+
+(String Literal)
+
+そのユーザーが登録したサーバーのFQDN文字列です。
+
+`(?=^.{1,254}$)(^(?:(?!\d+\.|-)[a-zA-Z0-9_\-]{1,63}(?<!-)\.)+(?:[a-zA-Z]{2,})$)`
+
+参照：[Symantec/ Security Response/ Glossary/ FQDN (fully qualified domain name)](https://www.symantec.com/security_response/glossary/define.jsp?letter=f&word=fqdn-fully-qualified-domain-name)
+
+***
+
+## User.Locator
+
+(String Literal)
+
+登録したユーザーのFQDNと、LocalIDを組み合わせた文字列です。
+システム内でユーザーを一意に識別するために利用されます。
+
+`LocalID@FQDN`
+
+***
+
+## 認証情報
+
+（未定義）
+
+***
+
+## Ownership
+
+本の所有に関する情報です。
+ブロックチェーン内では、 `owner + isbn` で単純に文字列連結したものをkeyとして扱います。
+
+| カラム名  | 型名                                             | 備考     |
+| --------- | ------------------------------------------------ | -------- |
+| owner     | [User.Locator](#user-content-userlocator)        | 所有者   |
+| isbn      | [ISBN13](#user-content-isbn13)                   |          |
+| createdAt | [ISO8601Datetime](#user-content-iso8601datetime) | 登録日時 |
+
+***
+
+## ISBN13
+
+(String Literal)
+
+[Wikipedia: ISBN](https://ja.wikipedia.org/wiki/ISBN)
+
++ ISBN10は13桁に変換（規則があるらしい）して保持
++ ハイフン等を除いた、数字だけの文字列で保持
+
+***
+
+## ISO8601DateTime
+
+(String Literal)
+
+[Wikipedia: ISO 8601](https://ja.wikipedia.org/wiki/ISO_8601)
+
++ 日付と時刻情報まで含めたもの
++ タイムゾーンはUTC（末尾にZがつくやつ）
+
+***
+
+## Trading
+
+本の貸し借り・返却に関する情報です。
+
+| カラム名   | 型名                                              | 備考                 |
+| ---------- | ------------------------------------------------- | -------------------- |
+| id         | [UUID](#user-content-uuid)                        |                      |
+| owner      | [User.Locator](#user-content-userlocator)         | 本の所有者           |
+| borrower   | [User.Locator](#user-content-userlocator)         | 借りる人             |
+| isbn       | [ISBN13](#user-content-isbn13)                    | 対象の日時           |
+| lendAt     | [ISO8601Datetime](#user-content-iso8601datetime)  | 貸出日時             |
+| returnedAt | [ISO8601Datetime](#user-content-iso8601datetime)? | 返却日時　初期値null |
+
+***
+
+## UUID
+
+String Literal
+
+[Wikipedia: UUID](https://ja.wikipedia.org/wiki/UUID)
+
++ UUID v4（ランダム生成）
++ 区切りにハイフン(-)を含む
