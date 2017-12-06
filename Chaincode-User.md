@@ -6,7 +6,7 @@
 
 | index | (name)  | type                                                | desc       |
 | ----- | ------- | --------------------------------------------------- | ---------- |
-| 0     | method  | "getUser"                                           | メソッド名 |
+| 0     | method  | `"getUser"`                                         | メソッド名 |
 | 1     | locator | [User.Locator](Data-Model#user-content-userlocator) |            |
 
 ### Response
@@ -23,7 +23,7 @@
 
 | index | (name) | type                                                                       | desc                   |
 | ----- | ------ | -------------------------------------------------------------------------- | ---------------------- |
-| 0     | method | "getUsersList"                                                             | メソッド名             |
+| 0     | method | `"getUsersList"`                                                           | メソッド名             |
 | 1     | host   | [FQDN](Data-Model#user-content-fqdn) or EmptyString                        | 認証サーバーのドメイン |
 | 2     | id     | [User.LocalID](Data-Model#user-content-userlocalid) or EmptyString         |                        |
 | 3     | name   | [User.DisplayName](Data-Model#user-content-userdisplayname) or EmptyString |                        |
@@ -44,7 +44,7 @@ Array of [User](Data-Model#user-content-user)
 
 | index | (name) | type                                                    | desc                         |
 | ----- | ------ | ------------------------------------------------------- | ---------------------------- |
-| 0     | method | "createUser"                                            | メソッド名                   |
+| 0     | method | `"createUser"`                                          | メソッド名                   |
 | 1     | id     | [User.ID](Data-Model#user-content-userid)               | 同一ドメイン内で一意な文字列 |
 | 2     | host   | [FQDN](Data-Model#user-content-fqdn)                    | 認証サーバーのドメイン       |
 | 3     | name   | [User.DisplayName](Data-Model#user-content-displayname) | 50文字までの任意のユーザー名 |
@@ -60,7 +60,7 @@ Array of [User](Data-Model#user-content-user)
 
 | index | (name)  | type                                                        | desc                         |
 | ----- | ------- | ----------------------------------------------------------- | ---------------------------- |
-| 0     | method  | "updateUser"                                                | メソッド名                   |
+| 0     | method  | `"updateUser"`                                              | メソッド名                   |
 | 1     | locator | [User.Locator](Data-Model#user-content-userlocator)         | 更新する対象のユーザー名     |
 | 2     | name    | [User.DisplayName](Data-Model#user-content-userdisplayname) | 更新後のユーザー名           |
 
@@ -74,5 +74,5 @@ Array of [User](Data-Model#user-content-user)
 
 | index | (name)  | type                                                | desc                         |
 | ----- | ------- | --------------------------------------------------- | ---------------------------- |
-| 0     | method  | "deleteUser"                                        | メソッド名                   |
+| 0     | method  | `"deleteUser"`                                      | メソッド名                   |
 | 1     | locator | [User.Locator](Data-Model#user-content-userlocator) | 削除する対象のユーザー       |
