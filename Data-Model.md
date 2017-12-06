@@ -123,6 +123,10 @@
 
 ## String Literal Types
 
+フォーマットが決まっている文字列に関して記載しています。
+
+***
+
 ### UUID
 
 [Wikipedia: UUID](https://ja.wikipedia.org/wiki/UUID)
@@ -137,6 +141,8 @@
 #### Sample
 
 `"'83022881-e0f9-4e37-b762-682791aa518d'"`
+
+***
 
 ### User.LocalID
 
@@ -155,6 +161,8 @@
 
 `"huruikagi"`
 
+***
+
 ### User.DisplayName
 
 ユーザーの表示名となる文字列です。
@@ -171,6 +179,8 @@ IDと違い、他のユーザーと重複して構いません。
 
 `"ふるいかぎ"`
 
+***
+
 ### Room.Purpose
 
 その部屋が、貸出のためか、返却のためかを表します。
@@ -183,6 +193,8 @@ IDと違い、他のユーザーと重複して構いません。
 
 `"rental"`
 
+***
+
 ### Room.Role
 
 部屋の中で、主催者か、非招待者かを表します。
@@ -194,6 +206,8 @@ IDと違い、他のユーザーと重複して構いません。
 #### Sample
 
 `"inviter"`
+
+***
 
 ### FQDN
 
@@ -209,6 +223,8 @@ IDと違い、他のユーザーと重複して構いません。
 
 `"kbc-itw.net"`
 
+***
+
 ### User.Locator
 
 登録したユーザーのFQDNと、LocalIDを組み合わせた文字列です。
@@ -222,12 +238,16 @@ IDと違い、他のユーザーと重複して構いません。
 
 `"huruikagi@kbc-itw.net"`
 
+***
+
 ### ISBN13
 
 [Wikipedia: ISBN](https://ja.wikipedia.org/wiki/ISBN)
 
 + ISBN10は13桁に変換（規則があるらしい）して保持
 + ハイフン等を除いた、数字だけの文字列で保持
+
+***
 
 ### ISO8601DateTime
 
