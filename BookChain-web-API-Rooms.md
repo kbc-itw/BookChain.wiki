@@ -229,6 +229,9 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
 + actionに必要なパラメタが足りない
 + actionの送信順序が期待されるものではない
 + action内で指定されているパラメタの形式が不正である
++ データの整合性がとれない
+  + （貸出時）貸す人が、該当の本の所有情報を登録していない
+  + （返却時）該当の（所有者・借りる人・書籍）組み合わせの、貸出中の情報が存在しない
 
 などの状況が該当します。
 
@@ -239,7 +242,7 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
     "action": "INVALID_ACTION",
     "data": {
         "youSend": { "action": "REQUEST_PROPOSAL", "data": "9784774183671" },
-        "message": "REQUEST_PROPOSALがなんか２回目きた、的なこと"
+        "message": "expect APPROVE_PROPOSAL or CANCEL_REQUEST"
     }
 }
 ```
