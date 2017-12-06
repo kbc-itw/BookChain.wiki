@@ -26,11 +26,12 @@
 本の所有に関する情報です。
 ブロックチェーン内では、 `owner + isbn` で単純に文字列連結したものをkeyとして扱います。
 
-| カラム名  | 型名                                             | 備考     |
-| --------- | ------------------------------------------------ | -------- |
-| owner     | [User.Locator](#user-content-userlocator)        | 所有者   |
-| isbn      | [ISBN13](#user-content-isbn13)                   |          |
-| createdAt | [ISO8601Datetime](#user-content-iso8601datetime) | 登録日時 |
+| カラム名  | 型名                                                            | 備考     |
+| --------- | --------------------------------------------------------------- | -------- |
+| owner     | [User.Locator](#user-content-userlocator)                       | 所有者   |
+| isbn      | [ISBN13](#user-content-isbn13)                                  |          |
+| createdAt | [ISO8601Datetime](#user-content-iso8601datetime)                | 登録日時 |
+| daletedAt | [ISO8601Datetime](#user-content-iso8601datetime) or `undefined` | 削除日時 |
 
 ***
 
