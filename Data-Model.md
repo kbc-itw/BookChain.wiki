@@ -209,6 +209,20 @@ IDと違い、他のユーザーと重複して構いません。
 
 ***
 
+### Room.InviteToken
+
+正当な非招待者かを簡易に検証するために利用する、招待コードです。
+
+#### Definition
+
+`^[a-zA-Z0-9]{36}$`
+
+#### Sample
+
+`"JUGt2HUkqFTUfkyuC0MfmSN9BCdZPKDTSdOY"`
+
+***
+
 ### FQDN
 
 そのユーザーが登録したサーバーのFQDN文字列です。
