@@ -50,6 +50,20 @@
 
 ***
 
+## Room
+
+| カラム名  | 型名                                                            | 備考                     |
+| --------- | --------------------------------------------------------------- | ------------------------ |
+| id        | [UUID](#user-content-uuid)                                      | 部屋を一意に表すID       |
+| host      | [FQDN](#user-content-fqdn)                                      | 取引を行うインスタンス   |
+| purpose   | [Room.Purpose](#user-content-roompurpose)                       | 部屋の目的               |
+| inviter   | [User.Locator](#user-content-userlocator)                       | 部屋を作成したユーザー   |
+| guest     | [User.Locator](#user-content-userlocator) or `undefined`        | 部屋に招待されたユーザー |
+| createdAt | [ISO8601Datetime](#user-content-iso8601datetime)                | 部屋の作成日時           |
+| closedAt  | [ISO8601Datetime](#user-content-iso8601datetime) or `undefined` | 部屋の終了日時           |
+
+***
+
 ## String Literal Types
 
 ### UUID
@@ -79,6 +93,18 @@ IDと違い、他のユーザーと重複して構いません。
 
 + 1文字以上50文字以下の任意の文字列
 + 変更可能
+
+### Room.Purpose
+
+その部屋が、貸出のためか、返却のためかを表します。
+
+`^rental$\|^return$`
+
+### Room.Role
+
+部屋の中で、主催者か、非招待者かを表します。
+
+`^inviter$|^guest$`
 
 ### FQDN
 
