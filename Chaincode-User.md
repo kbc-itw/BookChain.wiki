@@ -17,16 +17,16 @@
 
 ### Args
 
-| index | (name) | type                  | desc                         |
-| ----- | ------ | --------------------- | ---------------------------- |
-| 0     | method | "findUsersByHostname" | メソッド名                   |
-| 1     | host   | FQDN                  | 認証サーバーのドメイン       |
-| 2     | limit  |                       |                              |
-| 3     | offset |                       |                              |
+| index | (name) | type                                 | desc                   |
+| ----- | ------ | ------------------------------------ | ---------------------- |
+| 0     | method | "findUsersByHostname"                | メソッド名             |
+| 1     | host   | [FQDN](Data-Model#user-content-fqdn) | 認証サーバーのドメイン |
+| 2     | limit  | Integer                              |                        |
+| 3     | offset | Integer                              |                        |
 
 ### Response
 
-User[]
+Array of [User](Data-Model#user-content-user)
 
 ***
 
@@ -34,16 +34,16 @@ User[]
 
 ### Args
 
-| index | (name) | type                  | desc                         |
-| ----- | ------ | --------------------- | ---------------------------- |
-| 0     | method | "findUsersByUsername" | メソッド名                   |
-| 1     | name   | String                | ユーザーの表示名             |
-| 2     | limit  |                       |                              |
-| 3     | offset |                       |                              |
+| index | (name) | type                                                        | desc             |
+| ----- | ------ | ----------------------------------------------------------- | ---------------- |
+| 0     | method | "findUsersByUsername"                                       | メソッド名       |
+| 1     | name   | [User.DisplayName](Data-Model#user-content-userdisplayname) | ユーザーの表示名 |
+| 2     | limit  | Integer                                                     |                  |
+| 3     | offset | Integer                                                     |                  |
 
 ### Response
 
-User[]
+Array of [User](Data-Model#user-content-user)
 
 ***
 
@@ -53,12 +53,12 @@ User[]
 
 ### Args
 
-| index | (name) | type         | desc                         |
-| ----- | ------ | ------------ | ---------------------------- |
-| 0     | method | "createUser" | メソッド名                   |
-| 1     | id     | User.ID      | 同一ドメイン内で一意な文字列 |
-| 2     | host   | FQDN         | 認証サーバーのドメイン       |
-| 3     | name   | String       | 50文字までの任意のユーザー名 |
+| index | (name) | type                                                    | desc                         |
+| ----- | ------ | ------------------------------------------------------- | ---------------------------- |
+| 0     | method | "createUser"                                            | メソッド名                   |
+| 1     | id     | [User.ID](Data-Model#user-content-userid)               | 同一ドメイン内で一意な文字列 |
+| 2     | host   | [FQDN](Data-Model#user-content-fqdn)                    | 認証サーバーのドメイン       |
+| 3     | name   | [User.DisplayName](Data-Model#user-content-displayname) | 50文字までの任意のユーザー名 |
 
 ***
 
@@ -69,11 +69,11 @@ User[]
 
 ### Args
 
-| index | (name)  | type         | desc                         |
-| ----- | ------- | ------------ | ---------------------------- |
-| 0     | method  | "updateUser" | メソッド名                   |
-| 1     | locator | User.Locator | 更新する対象のユーザー名     |
-| 2     | name    | String       | 更新後のユーザー名           |
+| index | (name)  | type                                                        | desc                         |
+| ----- | ------- | ----------------------------------------------------------- | ---------------------------- |
+| 0     | method  | "updateUser"                                                | メソッド名                   |
+| 1     | locator | [User.Locator](Data-Model#user-content-userlocator)         | 更新する対象のユーザー名     |
+| 2     | name    | [User.DisplayName](Data-Model#user-content-userdisplayname) | 更新後のユーザー名           |
 
 ***
 
@@ -83,7 +83,7 @@ User[]
 
 ### Args
 
-| index | (name)  | type         | desc                         |
-| ----- | ------- | ------------ | ---------------------------- |
-| 0     | method  | "deleteUser" | メソッド名                   |
-| 1     | locator | User.Locator | 削除する対象のユーザー       |
+| index | (name)  | type                                                | desc                         |
+| ----- | ------- | --------------------------------------------------- | ---------------------------- |
+| 0     | method  | "deleteUser"                                        | メソッド名                   |
+| 1     | locator | [User.Locator](Data-Model#user-content-userlocator) | 削除する対象のユーザー       |
