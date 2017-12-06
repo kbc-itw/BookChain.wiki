@@ -96,7 +96,7 @@ IDと違い、他のユーザーと重複して構いません。
 
 ### ISBN13
 
-(String Literal)
+一般的な書籍にそれぞれ付与されているISBNコードです。
 
 [Wikipedia: ISBN](https://ja.wikipedia.org/wiki/ISBN)
 
@@ -105,9 +105,9 @@ IDと違い、他のユーザーと重複して構いません。
 
 ### ISO8601DateTime
 
-(String Literal)
+日時情報を文字列で表したものです。
 
 [Wikipedia: ISO 8601](https://ja.wikipedia.org/wiki/ISO_8601)
 
-+ 日付と時刻情報まで含めたもの
++ 日付+時刻情報まで含めたもの
 + タイムゾーンはUTC（末尾にZがつくやつ）
