@@ -1,4 +1,4 @@
-## findUserByLocator
+## getUser
 
 指定された locator で表される、単一のユーザー情報を取得します。
 
@@ -15,7 +15,7 @@
 
 ***
 
-## findUsers
+## getUsersList
 
 指定した条件に合致するユーザー情報の一覧を取得します。
 
