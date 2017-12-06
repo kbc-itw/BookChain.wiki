@@ -64,6 +64,6 @@ not support
 
 | index | (name) | type                                                | desc       |
 | ----- | ------ | --------------------------------------------------- | ---------- |
-| 0     | method | `"createOwnership"`                                 | メソッド名 |
+| 0     | method | `"deleteOwnership"`                                 | メソッド名 |
 | 1     | owner  | [User.Locator](Data-Model#user-content-userlocator) |            |
 | 2     | isbn   | [ISBN13](Data-Model#user-content-isbn13)            |            |
