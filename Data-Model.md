@@ -1,4 +1,4 @@
-システム内でやり取りされるデータ
+システム内でやりとりされるデータ形式の一覧です。
 
 ***
 
@@ -6,12 +6,12 @@
 
 認証情報を含まない、一般に公開されるユーザー情報です。
 
-| カラム名    | 型名                                              | 備考 |
-| ----------- | ------------------------------------------------- | ---- |
-| id          | [User.LocalID](#user-content-userlocalid)         |      |
-| host        | [FQDN](#user-content-fqdn)                        |      |
-| locator     | [User.Locator](#user-content-userlocator)         |      |
-| name        | [User.DisplayName](#user-content-userdisplayname) |      |
+| カラム名    | 型名                                              | 備考                                               |
+| ----------- | ------------------------------------------------- | -------------------------------------------------- |
+| id          | [User.LocalID](#user-content-userlocalid)         | 同一BookChainインスタンス内で一意となる文字列      |
+| host        | [FQDN](#user-content-fqdn)                        | このユーザーが登録しているインスタンス             |
+| locator     | [User.Locator](#user-content-userlocator)         | 全システム内でユーザーを一意に識別するための文字列 |
+| name        | [User.DisplayName](#user-content-userdisplayname) | ユーザーの表示名                                   |
 
 ***
 
@@ -29,7 +29,7 @@
 | カラム名  | 型名                                                            | 備考     |
 | --------- | --------------------------------------------------------------- | -------- |
 | owner     | [User.Locator](#user-content-userlocator)                       | 所有者   |
-| isbn      | [ISBN13](#user-content-isbn13)                                  |          |
+| isbn      | [ISBN13](#user-content-isbn13)                                  | 本       |
 | createdAt | [ISO8601Datetime](#user-content-iso8601datetime)                | 登録日時 |
 | daletedAt | [ISO8601Datetime](#user-content-iso8601datetime) or `undefined` | 削除日時 |
 
@@ -39,14 +39,14 @@
 
 本の貸し借り・返却に関する情報です。
 
-| カラム名   | 型名                                              | 備考                 |
-| ---------- | ------------------------------------------------- | -------------------- |
-| id         | [UUID](#user-content-uuid)                        |                      |
-| owner      | [User.Locator](#user-content-userlocator)         | 本の所有者           |
-| borrower   | [User.Locator](#user-content-userlocator)         | 借りる人             |
-| isbn       | [ISBN13](#user-content-isbn13)                    | 対象の日時           |
-| lendAt     | [ISO8601Datetime](#user-content-iso8601datetime)  | 貸出日時             |
-| returnedAt | [ISO8601Datetime](#user-content-iso8601datetime)? | 返却日時　初期値null |
+| カラム名   | 型名                                                            | 備考               |
+| ---------- | --------------------------------------------------------------- | ------------------ |
+| id         | [UUID](#user-content-uuid)                                      | 取引を一意に表すID |
+| owner      | [User.Locator](#user-content-userlocator)                       | 本の所有者         |
+| borrower   | [User.Locator](#user-content-userlocator)                       | 借りる人           |
+| isbn       | [ISBN13](#user-content-isbn13)                                  | 貸し出された本     |
+| lendAt     | [ISO8601Datetime](#user-content-iso8601datetime)                | 貸出日時           |
+| returnedAt | [ISO8601Datetime](#user-content-iso8601datetime) or `undefined` | 返却日時           |
 
 ***
 
@@ -97,8 +97,6 @@ IDと違い、他のユーザーと重複して構いません。
 
 ### ISBN13
 
-一般的な書籍にそれぞれ付与されているISBNコードです。
-
 [Wikipedia: ISBN](https://ja.wikipedia.org/wiki/ISBN)
 
 + ISBN10は13桁に変換（規則があるらしい）して保持
@@ -106,9 +104,7 @@ IDと違い、他のユーザーと重複して構いません。
 
 ### ISO8601DateTime
 
-日時情報を文字列で表したものです。
-
 [Wikipedia: ISO 8601](https://ja.wikipedia.org/wiki/ISO_8601)
 
-+ 日付+時刻情報まで含めたもの
++ 日付と時刻情報まで含めたもの
 + タイムゾーンはUTC（末尾にZがつくやつ）
