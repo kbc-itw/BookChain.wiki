@@ -211,12 +211,12 @@ socketを通じて部屋情報・招待した人の情報が送信されてく�
 
 ```json
 {
-    "action": "ROOM_CLOSED",
+    "action": "TRANSACTION_CANCELED",
     "data": "（なんか理由を表す文字列）"
 }
 ```
 
-+ `"INVITER_SEND_CANSEL_REQUEST"`
-+ `"GUEST_SEND_CANSEL_REQUEST"`
++ `"INVITER_SEND_CANCEL_REQUEST"`
++ `"GUEST_SEND_CANCEL_REQUEST"`
 + `"ROOM_TIMEOUT"`
-+ `"SERVER_INTERNAL_ERROR_OCCUERRD"`
++ `"SERVER_INTERNAL_ERROR_OCCURRED"`
