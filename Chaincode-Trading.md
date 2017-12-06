@@ -1,5 +1,3 @@
-# Chaincode Trading
-
 ## getTrading
 
 指定されたID値を持つ取引情報を取得します。
