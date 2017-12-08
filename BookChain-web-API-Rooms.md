@@ -59,7 +59,7 @@ WebSocketに接続して取引を行う。
 | ------- | --------------------------------------------------- | ---------------- |
 | id      | [UUID](Data-Model#user-content-uuid)                | 接続先の部屋のID |
 | locator | [User.Locator](Data-Model#user-content-userlocator) | 自身を示す文字列 |
-| role    | [Room.Role](Data-Model#user-content-roomrole)       |                  |
+| role    | [Room.Role](Data-Model#user-content-roomrole)       | `"inviter"` 固定 |
 
 #### 2. ゲスト情報の受け取り
 
@@ -126,7 +126,7 @@ socketを通じて取引情報（確定）が送信されてくるのを待ち�
 | ------------- | ----------------------------------------------------------- | ---------------- |
 | id            | [UUID](Data-Model#user-content-uuid)                        | 接続先の部屋のID |
 | locator       | [User.Locator](Data-Model#user-content-userlocator)         | 自身を示す文字列 |
-| role          | [Room.Role](Data-Model#user-content-roomrole)               |                  |
+| role          | [Room.Role](Data-Model#user-content-roomrole)               | `"guest"` 固定   |
 | inviteToken   | [Room.InviteToken](Data-Model#user-content-roominvitetoken) |                  |
 
 #### 2. 部屋情報の受け取り
