@@ -61,7 +61,7 @@
 
 ***
 
-## canselTrading
+## cancelTrading
 
 **TODO** どうしよ
 
@@ -69,5 +69,5 @@
 
 | index | (name) | type                                 | desc |
 | ----- | ------ | ------------------------------------ | ---- |
-| 0     | method | `"canselTrading"`                    |      |
+| 0     | method | `"cancelTrading"`                    |      |
 | 1     | id     | [UUID](Data-Model#user-content-uuid) |      |
