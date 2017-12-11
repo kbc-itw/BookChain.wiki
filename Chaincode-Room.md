@@ -13,7 +13,7 @@
 
 ***
 
-## guestJoinedTheRoom
+## guestJoinedRoom
 
 部屋に被招待者情報を付加します。
 
@@ -21,7 +21,7 @@
 
 | index | (name) | type                                                | description      |
 | ----- | ------ | --------------------------------------------------- | ---------------- |
-| 0     | method | `"guestJoinedTheRoom"`                              | メソッド名       |
+| 0     | method | `"guestJoinedRoom"`                                 | メソッド名       |
 | 1     | roomId | [UUID](Data-Model#user-content-uuid)                | 対象の部屋のID   |
 | 2     | guest  | [User.Locator](Data-Model#user-content-userlocator) | 加入したユーザー |
 
