@@ -11,6 +11,10 @@
 | 0     | method | `"getTrading"`                       | メソッド名   |
 | 1     | id     | [UUID](Data-Model#user-content-uuid) | 取引情報のID |
 
+### Returns
+
+[Trading](Data-Model#user-content-trading) or empty
+
 ***
 
 ## getTradingsList
