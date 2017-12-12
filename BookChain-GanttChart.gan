@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2017-11-12" view-index="0" gantt-divider-location="586" resource-divider-location="300" version="2.8.5" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2017-10-01" view-index="0" gantt-divider-location="586" resource-divider-location="300" version="2.8.4" locale="ja_JP">
     <description/>
-    <view zooming-state="default:4" id="gantt-chart">
-        <field id="tpd3" name="名前" width="254" order="0"/>
-        <field id="tpd4" name="開始日" width="157" order="1"/>
-        <field id="tpd5" name="終了日" width="156" order="2"/>
+    <view zooming-state="default:8" id="gantt-chart">
+        <field id="tpd3" name="名前" width="259" order="0"/>
+        <field id="tpd4" name="開始日" width="162" order="1"/>
+        <field id="tpd5" name="終了日" width="161" order="2"/>
         <option id="color.recent"><![CDATA[#ff3333]]></option>
     </view>
     <view id="resource-table">
@@ -43,15 +43,15 @@
             <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
         </taskproperties>
-        <task id="58" name="BookChain" meeting="false" start="2017-02-01" duration="265" complete="33" expand="true">
-            <task id="0" name="要件管理" meeting="false" start="2017-05-10" duration="11" complete="100" expand="true">
+        <task id="58" name="BookChain" meeting="false" start="2017-02-01" duration="265" complete="36" expand="true">
+            <task id="0" name="要件管理" meeting="false" start="2017-05-10" duration="11" complete="100" expand="false">
                 <task id="9" name="コンセプトペーパー作成" color="#8cb6ce" meeting="false" start="2017-05-10" duration="1" complete="100" expand="true"/>
                 <task id="10" name="要件仕様の定義" color="#8cb6ce" meeting="false" start="2017-05-10" duration="11" complete="100" expand="true"/>
             </task>
-            <task id="2" name="事前調査" meeting="false" start="2017-05-25" duration="8" complete="100" expand="true">
+            <task id="2" name="事前調査" meeting="false" start="2017-05-25" duration="8" complete="100" expand="false">
                 <task id="11" name="技術策定" color="#8cb6ce" meeting="false" start="2017-05-25" duration="8" complete="100" expand="true"/>
             </task>
-            <task id="3" name="仕様書" meeting="false" start="2017-06-06" duration="117" complete="100" expand="true">
+            <task id="3" name="仕様書" meeting="false" start="2017-06-06" duration="117" complete="100" expand="false">
                 <task id="12" name="外部仕様" meeting="false" start="2017-06-06" duration="19" complete="100" expand="true">
                     <task id="13" name="ユースケース記述" color="#8cb6ce" meeting="false" start="2017-06-06" duration="10" complete="100" expand="true"/>
                     <task id="14" name="ユースケース図" color="#8cb6ce" meeting="false" start="2017-06-19" duration="10" complete="100" expand="true"/>
@@ -61,12 +61,12 @@
                     <task id="17" name="WebAPI" color="#8cb6ce" meeting="false" start="2017-11-07" duration="7" complete="100" expand="true"/>
                 </task>
             </task>
-            <task id="4" name="開発計画" meeting="false" start="2017-10-31" duration="1" complete="100" expand="true">
+            <task id="4" name="開発計画" meeting="false" start="2017-10-31" duration="1" complete="100" expand="false">
                 <task id="18" name="開発環境検討" color="#8cb6ce" meeting="false" start="2017-10-31" duration="1" complete="100" expand="true"/>
                 <task id="19" name="仕様決定・作業見積もり・計画書" color="#8cb6ce" meeting="false" start="2017-10-31" duration="1" complete="100" expand="true"/>
             </task>
-            <task id="5" name="システム開発" meeting="false" start="2017-11-01" duration="48" complete="38" expand="true">
-                <task id="21" name="クライアントサイド" meeting="false" start="2017-11-07" duration="33" complete="78" expand="true">
+            <task id="5" name="システム開発" meeting="false" start="2017-11-01" duration="48" complete="65" expand="true">
+                <task id="21" name="クライアントサイド" meeting="false" start="2017-11-07" duration="33" complete="78" expand="false">
                     <depend id="6" type="2" difference="0" hardness="Strong"/>
                     <depend id="105" type="2" difference="0" hardness="Strong"/>
                     <task id="22" name="トップ" color="#8cb6ce" meeting="false" start="2017-11-07" duration="1" complete="100" expand="true"/>
@@ -77,7 +77,7 @@
                     <task id="26" name="新規取引" color="#8cb6ce" meeting="false" start="2017-11-21" duration="14" complete="100" expand="true"/>
                     <task id="27" name="返却" color="#8cb6ce" meeting="false" start="2017-11-21" duration="14" complete="100" expand="true"/>
                 </task>
-                <task id="47" name="ChainCode実装" meeting="false" start="2017-11-22" duration="13" complete="61" expand="true">
+                <task id="47" name="ChainCode実装" meeting="false" start="2017-11-22" duration="13" complete="61" expand="false">
                     <depend id="6" type="2" difference="0" hardness="Strong"/>
                     <task id="93" name="ChainCode設計" color="#8cb6ce" meeting="false" start="2017-11-22" duration="7" complete="100" expand="true">
                         <depend id="63" type="2" difference="0" hardness="Strong"/>
@@ -112,13 +112,14 @@
                         <task id="91" name="更新" meeting="false" start="2017-12-12" duration="1" complete="0" expand="true"/>
                     </task>
                 </task>
-                <task id="48" name="REST-ChainCode間ゲートウェイ" color="#000000" meeting="false" start="2017-11-01" duration="22" complete="0" expand="true">
+                <task id="48" name="REST-ChainCode間ゲートウェイ" color="#8cb6ce" meeting="false" start="2017-11-01" duration="22" complete="100" expand="true">
                     <depend id="6" type="2" difference="0" hardness="Strong"/>
                 </task>
-                <task id="30" name="REST API" meeting="false" start="2017-12-13" duration="14" complete="0" expand="true">
+                <task id="116" name="環境構築シェル記述" color="#8cb6ce" meeting="false" start="2017-12-01" duration="9" complete="75" expand="true"/>
+                <task id="30" name="REST API" meeting="false" start="2017-12-13" duration="9" complete="0" expand="false">
                     <depend id="6" type="2" difference="0" hardness="Strong"/>
                     <depend id="105" type="2" difference="0" hardness="Strong"/>
-                    <task id="103" name="ログイン" meeting="false" start="2018-01-08" duration="1" complete="0" expand="true"/>
+                    <task id="103" name="ログイン" color="#8cb6ce" meeting="false" start="2017-12-25" duration="1" complete="0" expand="true"/>
                     <task id="32" name="REST会員情報管理" color="#000000" meeting="false" start="2017-12-13" duration="4" complete="0" expand="true">
                         <task id="34" name="取得" meeting="false" start="2017-12-13" duration="4" complete="0" expand="true"/>
                         <task id="35" name="更新" meeting="false" start="2017-12-18" duration="1" complete="0" expand="true"/>
@@ -136,7 +137,8 @@
                         <task id="45" name="更新" meeting="false" start="2017-12-22" duration="1" complete="0" expand="true"/>
                     </task>
                 </task>
-                <task id="105" name="クライアント-Rest間調整" color="#000000" meeting="false" start="2018-01-09" duration="6" complete="0" expand="true">
+                <task id="115" name="セッション管理データベース選定" meeting="false" start="2018-01-09" duration="3" complete="0" expand="true"/>
+                <task id="105" name="クライアント-Rest間調整" color="#000000" meeting="false" start="2018-01-09" duration="6" complete="0" expand="false">
                     <task id="106" name="ログイン" meeting="false" start="2018-01-09" duration="2" complete="0" expand="true"/>
                     <task id="107" name="書籍登録" meeting="false" start="2018-01-09" duration="1" complete="0" expand="true"/>
                     <task id="108" name="書籍一覧" meeting="false" start="2018-01-09" duration="2" complete="0" expand="true"/>
@@ -145,7 +147,7 @@
                     <task id="111" name="プロフィール" meeting="false" start="2018-01-16" duration="1" complete="0" expand="true"/>
                 </task>
             </task>
-            <task id="6" name="テスト・評価" color="#000000" meeting="false" start="2018-01-17" duration="11" complete="0" expand="true">
+            <task id="6" name="テスト・評価" color="#000000" meeting="false" start="2018-01-17" duration="11" complete="0" expand="false">
                 <task id="52" name="結合テスト" meeting="false" start="2018-01-17" duration="11" complete="0" expand="true"/>
             </task>
             <task id="99" name="冬休み開始" color="#8cb6ce" meeting="true" start="2017-12-18" duration="0" complete="0" expand="true"/>
