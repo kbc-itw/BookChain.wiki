@@ -51,7 +51,7 @@ Array of [Ownership](Data-Model#user-content-ownership)
 
 ### Error
 
-指定された条件に一致するStateが存在しなかったとき、エラーを返します。
+指定された条件に一致するStateが既に存在していたとき、エラーを返却します。
 
 ***
 
