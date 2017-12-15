@@ -46,7 +46,6 @@
 | owner     | [User.Locator](#user-content-userlocator)                       | 所有者   |
 | isbn      | [ISBN13](#user-content-isbn13)                                  | 本       |
 | createdAt | [ISO8601Datetime](#user-content-iso8601datetime)                | 登録日時 |
-| daletedAt | [ISO8601Datetime](#user-content-iso8601datetime) or `undefined` | 削除日時 |
 
 ### Sample
 
