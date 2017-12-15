@@ -44,10 +44,11 @@ Array of [Ownership](Data-Model#user-content-ownership)
 
 ### Args
 
-| index | (name) | type                                                | desc       |
-| ----- | ------ | --------------------------------------------------- | ---------- |
-| 0     | owner  | [User.Locator](Data-Model#user-content-userlocator) |            |
-| 1     | isbn   | [ISBN13](Data-Model#user-content-isbn13)            |            |
+| index | (name)    | type                                                       | desc       |
+| ----- | --------- | ---------------------------------------------------------- | ---------- |
+| 0     | owner     | [User.Locator](Data-Model#user-content-userlocator)        |            |
+| 1     | isbn      | [ISBN13](Data-Model#user-content-isbn13)                   |            |
+| 2     | createdAt | [ISO8601DateTime](Data-Model#user-content-iso8601datetime) |            |
 
 ### Error
 
