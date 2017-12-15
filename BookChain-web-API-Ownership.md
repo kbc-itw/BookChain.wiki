@@ -2,22 +2,7 @@
 
 ## Ownership Schema
 
-| name      | type         | desc                               |
-| --------- | ------------ | ---------------------------------- |
-| owner     | User.Locator | 所有者                             |
-| isbn      | ISBN13       | 登録されている本のISBNコード       |
-| createdAt | ISO8601      | 登録日時                           |
-| deletedAt | ISO8601?     | 削除日時（削除されている場合のみ） |
-
-### JSON Sample
-
-```json
-{
-    "owner": "huruikagi@kbc-itw.net",
-    "isbn": "9784873114675",
-    "createdAt": "2017-11-21T04:37:11.247Z"
-}
-```
+[DataModel Ownership](Data-Model#user-content-ownership)
 
 ***
 
