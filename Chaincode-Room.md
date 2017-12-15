@@ -6,10 +6,14 @@
 
 | index | (name)  | type                                                | description                  |
 | ----- | ------- | --------------------------------------------------- | ---------------------------- |
-| 0     | method  | `"createRoom"`                                      | メソッド名                   |
+| 0     | id      | [UUID](Data-Model#user-content-uuid)                | 適当に生成して指定してね     |
 | 1     | purpose | [Room.Purpose](Data-Model#user-content-roompurpose) | 部屋の用途                   |
 | 2     | inviter | [User.Locator](Data-Model#user-content-userlocator) | 作成を要求したユーザー       |
 | 3     | host    | [FQDN](Data-Model#user-content-fqdn)                | 作成を依頼されたインスタンス |
+
+### Returns
+
+[Room](Data-Model#user-content-room)
 
 ***
 
@@ -21,9 +25,8 @@
 
 | index | (name) | type                                                | description      |
 | ----- | ------ | --------------------------------------------------- | ---------------- |
-| 0     | method | `"guestJoinedRoom"`                                 | メソッド名       |
-| 1     | roomId | [UUID](Data-Model#user-content-uuid)                | 対象の部屋のID   |
-| 2     | guest  | [User.Locator](Data-Model#user-content-userlocator) | 加入したユーザー |
+| 0     | roomId | [UUID](Data-Model#user-content-uuid)                | 対象の部屋のID   |
+| 1     | guest  | [User.Locator](Data-Model#user-content-userlocator) | 加入したユーザー |
 
 ***
 
@@ -35,5 +38,4 @@
 
 | index | (name) | type                                 | description    |
 | ----- | ------ | ------------------------------------ | -------------- |
-| 0     | method | `"closeRoom"`                        | メソッド名     |
-| 1     | id     | [UUID](Data-Model#user-content-uuid) | 対象の部屋のID |
+| 0     | id     | [UUID](Data-Model#user-content-uuid) | 対象の部屋のID |
