@@ -36,6 +36,7 @@
 | owner    | User.Locator? | `undefined` |                         |
 | borrower | User.Locator? | `undefined` |                         |
 | isbn     | ISBN13?       | `undefined` |                         |
+|isReturned| Boolean?      | `undefined` |                         |
 | limit    | Int?          | `undefined` | 取得最大件数            |
 | offset   | Int?          | `undefined` | 何件目から取得するか    |
 
