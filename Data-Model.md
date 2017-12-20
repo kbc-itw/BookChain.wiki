@@ -225,12 +225,13 @@ IDと違い、他のユーザーと重複して構いません。
 ### FQDN
 
 そのユーザーが登録したサーバーのFQDN文字列です。
+ただし、末尾に `.` はつけないでください。
 
 参照：[Symantec/ Security Response/ Glossary/ FQDN (fully qualified domain name)](https://www.symantec.com/security_response/glossary/define.jsp?letter=f&word=fqdn-fully-qualified-domain-name)
 
 #### Definition
 
-`(?=^.{1,254}$)(^(?:(?!\d+\.|-)[a-zA-Z0-9_\-]{1,63}(?<!-)\.)+(?:[a-zA-Z]{2,})$)` （例）
+(略)
 
 #### Sample
 
