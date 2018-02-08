@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2017-11-01" view-index="0" gantt-divider-location="586" resource-divider-location="300" version="2.8.4" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2017-12-17" view-index="0" gantt-divider-location="586" resource-divider-location="300" version="2.8.5" locale="ja_JP">
     <description/>
-    <view zooming-state="default:8" id="gantt-chart">
+    <view zooming-state="default:4" id="gantt-chart">
         <field id="tpd3" name="名前" width="252" order="0"/>
         <field id="tpd4" name="開始日" width="158" order="1"/>
         <field id="tpd5" name="終了日" width="157" order="2"/>
@@ -43,7 +43,7 @@
             <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
         </taskproperties>
-        <task id="58" name="BookChain" color="#000000" meeting="false" start="2017-05-10" duration="195" complete="90" expand="true">
+        <task id="58" name="BookChain" color="#000000" meeting="false" start="2017-05-10" duration="195" complete="91" expand="true">
             <task id="0" name="要件管理" meeting="false" start="2017-05-10" duration="11" complete="100" expand="true">
                 <task id="9" name="コンセプトペーパー作成" color="#8cb6ce" meeting="false" start="2017-05-10" duration="1" complete="100" expand="true"/>
                 <task id="10" name="要件仕様の定義" color="#8cb6ce" meeting="false" start="2017-05-10" duration="11" complete="100" expand="true"/>
@@ -136,14 +136,14 @@
                 <task id="106" name="ログイン" color="#8cb6ce" meeting="false" start="2018-01-12" duration="8" complete="100" expand="true"/>
                 <task id="115" name="セッション管理データベース選定" color="#8cb6ce" meeting="false" start="2018-01-09" duration="3" complete="100" expand="true"/>
             </task>
-            <task id="6" name="テスト・評価" color="#000000" meeting="false" start="2018-02-01" duration="7" complete="25" expand="true">
-                <task id="52" name="結合テスト" color="#8cb6ce" meeting="false" start="2018-02-01" duration="7" complete="25" expand="true"/>
+            <task id="6" name="テスト・評価" color="#000000" meeting="false" start="2018-02-01" duration="7" complete="40" expand="true">
+                <task id="52" name="結合テスト" color="#8cb6ce" meeting="false" start="2018-02-01" duration="7" complete="40" expand="true"/>
             </task>
             <task id="99" name="冬休み開始" color="#8cb6ce" meeting="true" start="2017-12-18" duration="0" complete="0" expand="true"/>
             <task id="100" name="冬休み終了" color="#8cb6ce" meeting="true" start="2018-01-08" duration="0" complete="0" expand="true"/>
             <task id="57" name="完成予定" color="#8cb6ce" meeting="true" start="2018-01-31" duration="0" complete="0" expand="true"/>
-            <task id="7" name="ドキュメント作成" meeting="false" start="2018-02-01" duration="11" complete="40" expand="true">
-                <task id="54" name="プレゼン資料" color="#8cb6ce" meeting="false" start="2018-02-01" duration="11" complete="80" expand="true"/>
+            <task id="7" name="ドキュメント作成" meeting="false" start="2018-02-01" duration="11" complete="45" expand="true">
+                <task id="54" name="プレゼン資料" color="#8cb6ce" meeting="false" start="2018-02-01" duration="11" complete="90" expand="true"/>
                 <task id="55" name="ソフトウェアマニュアル" meeting="false" start="2018-02-01" duration="11" complete="0" expand="true"/>
             </task>
             <task id="8" name="卒研発表" color="#8cb6ce" meeting="true" start="2018-02-16" duration="0" complete="0" expand="true"/>
