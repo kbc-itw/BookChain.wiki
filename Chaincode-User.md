@@ -6,8 +6,7 @@
 
 | index | (name)  | type                                                | desc       |
 | ----- | ------- | --------------------------------------------------- | ---------- |
-| 0     | method  | `"getUser"`                                         | メソッド名 |
-| 1     | locator | [User.Locator](Data-Model#user-content-userlocator) |            |
+| 0     | locator | [User.Locator](Data-Model#user-content-userlocator) |            |
 
 ### Response
 
@@ -23,7 +22,6 @@
 
 | index | (name) | type                                                                       | desc                   |
 | ----- | ------ | -------------------------------------------------------------------------- | ---------------------- |
-| 0     | method | `"getUsersList"`                                                           | メソッド名             |
 | 1     | host   | [FQDN](Data-Model#user-content-fqdn) or EmptyString                        | 認証サーバーのドメイン |
 | 2     | id     | [User.LocalID](Data-Model#user-content-userlocalid) or EmptyString         |                        |
 | 3     | name   | [User.DisplayName](Data-Model#user-content-userdisplayname) or EmptyString |                        |
