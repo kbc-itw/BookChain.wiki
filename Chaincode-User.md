@@ -22,11 +22,11 @@
 
 | index | (name) | type                                                                       | desc                   |
 | ----- | ------ | -------------------------------------------------------------------------- | ---------------------- |
-| 1     | host   | [FQDN](Data-Model#user-content-fqdn) or EmptyString                        | 認証サーバーのドメイン |
-| 2     | id     | [User.LocalID](Data-Model#user-content-userlocalid) or EmptyString         |                        |
-| 3     | name   | [User.DisplayName](Data-Model#user-content-userdisplayname) or EmptyString |                        |
-| 4     | limit  | IntegerString or EmptyString                                               |                        |
-| 5     | offset | IntegerString or EmptyString                                               |                        |
+| 0     | host   | [FQDN](Data-Model#user-content-fqdn) or EmptyString                        | 認証サーバーのドメイン |
+| 1     | id     | [User.LocalID](Data-Model#user-content-userlocalid) or EmptyString         |                        |
+| 2     | name   | [User.DisplayName](Data-Model#user-content-userdisplayname) or EmptyString |                        |
+| 3     | limit  | IntegerString or EmptyString                                               |                        |
+| 4     | offset | IntegerString or EmptyString                                               |                        |
 
 ### Response
 
@@ -42,10 +42,9 @@ Array of [User](Data-Model#user-content-user)
 
 | index | (name) | type                                                    | desc                         |
 | ----- | ------ | ------------------------------------------------------- | ---------------------------- |
-| 0     | method | `"createUser"`                                          | メソッド名                   |
-| 1     | id     | [User.ID](Data-Model#user-content-userid)               | 同一ドメイン内で一意な文字列 |
-| 2     | host   | [FQDN](Data-Model#user-content-fqdn)                    | 認証サーバーのドメイン       |
-| 3     | name   | [User.DisplayName](Data-Model#user-content-displayname) | 50文字までの任意のユーザー名 |
+| 0     | id     | [User.ID](Data-Model#user-content-userid)               | 同一ドメイン内で一意な文字列 |
+| 1     | host   | [FQDN](Data-Model#user-content-fqdn)                    | 認証サーバーのドメイン       |
+| 2     | name   | [User.DisplayName](Data-Model#user-content-displayname) | 50文字までの任意のユーザー名 |
 
 ***
 
@@ -58,9 +57,8 @@ Array of [User](Data-Model#user-content-user)
 
 | index | (name)  | type                                                        | desc                         |
 | ----- | ------- | ----------------------------------------------------------- | ---------------------------- |
-| 0     | method  | `"updateUser"`                                              | メソッド名                   |
-| 1     | locator | [User.Locator](Data-Model#user-content-userlocator)         | 更新する対象のユーザー名     |
-| 2     | name    | [User.DisplayName](Data-Model#user-content-userdisplayname) | 更新後のユーザー名           |
+| 0     | locator | [User.Locator](Data-Model#user-content-userlocator)         | 更新する対象のユーザー名     |
+| 1     | name    | [User.DisplayName](Data-Model#user-content-userdisplayname) | 更新後のユーザー名           |
 
 ***
 
@@ -72,5 +70,4 @@ Array of [User](Data-Model#user-content-user)
 
 | index | (name)  | type                                                | desc                         |
 | ----- | ------- | --------------------------------------------------- | ---------------------------- |
-| 0     | method  | `"deleteUser"`                                      | メソッド名                   |
-| 1     | locator | [User.Locator](Data-Model#user-content-userlocator) | 削除する対象のユーザー       |
+| 0     | locator | [User.Locator](Data-Model#user-content-userlocator) | 削除する対象のユーザー       |
